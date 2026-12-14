@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#090711">
     <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
-    <title>登录 — 炼金术师论坛</title>
+    <title>Log In — The Alchemist Forum</title>
     <link rel="stylesheet" href="../assets/css/forum.css">
     <script src="../assets/js/open-links-in-new-tab.js" defer></script>
     <script src="../assets/js/avatar-profile-links.js" defer></script>
@@ -25,22 +25,22 @@
 
       <section class="login-card" aria-labelledby="login-title">
         <div class="brand-mark login-mark" aria-hidden="true"><i></i><i></i><i></i></div>
-        <h1 class="login-title" id="login-title">登录</h1>
+        <h1 class="login-title" id="login-title">Log In</h1>
 
         <form class="login-form" data-login-form>
-          <label for="username">账号</label>
+          <label for="username">Username</label>
           <div class="input-wrap">
             <span class="input-icon" aria-hidden="true">◎</span>
-            <input id="username" name="username" type="text" placeholder="请输入账号" autocomplete="username" required>
+            <input id="username" name="username" type="text" placeholder="Enter your username" autocomplete="username" required>
           </div>
-          <label for="password">密码</label>
+          <label for="password">Password</label>
           <div class="input-wrap">
             <span class="input-icon input-icon--lock" aria-hidden="true">⌑</span>
-            <input id="password" name="password" type="password" placeholder="请输入密码" autocomplete="current-password" required>
-            <button class="password-toggle" type="button" aria-label="显示密码" data-password-toggle>显示</button>
+            <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+            <button class="password-toggle" type="button" aria-label="Show password" data-password-toggle>Show</button>
           </div>
           <p class="form-message" data-login-message role="status" aria-live="polite"></p>
-          <button class="login-submit" type="submit">登录</button>
+          <button class="login-submit" type="submit">Log In</button>
         </form>
       </section>
     </main>
@@ -48,12 +48,12 @@
     <section class="login-success" data-login-success hidden aria-live="polite">
       <div class="success-panel">
         <span class="success-check" aria-hidden="true">✓</span>
-        <h2>登录成功</h2>
+        <h2>Login Successful</h2>
         <div class="success-user">
-          <img src="../assets/images/rabbit_avatar.jpg" alt="" data-profile-user-id="0" data-profile-route-id="c047b8e63a21" title="查看萌萌小兔兔宝宝的个人主页">
-          <div><strong>【管理员】萌萌小兔兔宝宝</strong></div>
+          <img src="../assets/images/rabbit_avatar.jpg" alt="" data-profile-user-id="0" data-profile-route-id="c047b8e63a21" title="View Cute Little Rabbit Baby's profile">
+          <div><strong>[Administrator] Cute Little Rabbit Baby</strong></div>
         </div>
-        <p class="success-loading"><span class="loader"></span>加载中……</p>
+        <p class="success-loading"><span class="loader"></span>Loading…</p>
       </div>
     </section>
     <div class="toast" role="status" aria-live="polite"></div>

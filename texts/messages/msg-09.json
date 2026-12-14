@@ -1,310 +1,310 @@
 {
-  "speaker1": "硫磺火",
-  "speaker2": "偏我来时不逢春",
+  "speaker1": "Sulfur Fire",
+  "speaker2": "Spring Passed Me By",
   "dialogs": [
     {
-      "time": "一年零三个月前",
+      "time": "One year and three months ago",
       "content": [
         {
-          "speaker": "硫磺火",
-          "content": "可以收到吗？"
+          "speaker": "Sulfur Fire",
+          "content": "Can you receive this?"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "收到。"
+          "speaker": "Spring Passed Me By",
+          "content": "Got it."
         },
         {
-          "speaker": "硫磺火",
-          "content": "好耶~"
+          "speaker": "Sulfur Fire",
+          "content": "Great~"
         },
         {
-          "speaker": "硫磺火",
-          "content": "从今天起你就正式加入这个论坛了！"
+          "speaker": "Sulfur Fire",
+          "content": "As of today, you're officially part of this forum!"
         },
         {
-          "speaker": "硫磺火",
-          "content": "我们平常工作也不多，就是看看这些炼金术师在聊什么，有没有什么可疑的事情发生。"
+          "speaker": "Sulfur Fire",
+          "content": "We don't have much to do normally. We just keep an eye on what these alchemists are talking about and watch for anything suspicious."
         },
         {
-          "speaker": "硫磺火",
-          "content": "如果你确定有炼金术师违规了，直接将ta在论坛里的昵称以及违规的证据汇报给圣杯骑士即可，他会进行进一步的确认。"
+          "speaker": "Sulfur Fire",
+          "content": "If you're sure an alchemist has broken the rules, just report their forum nickname and the evidence to the Knight of Cups. He'll verify it further."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "好的，明白了。"
+          "speaker": "Spring Passed Me By",
+          "content": "All right, understood."
         }
       ]
     },
     {
-      "time": "一年前",
+      "time": "One year ago",
       "content": [
         {
-          "speaker": "硫磺火",
-          "content": "今天有一个叫核突的家伙，给我私信打广告卖药材..."
+          "speaker": "Sulfur Fire",
+          "content": "A guy called Wat Dat sent me a private message advertising medicinal herbs today..."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "我也收到了，我没有回复他。"
+          "speaker": "Spring Passed Me By",
+          "content": "I got one too. I didn't reply."
         },
         {
-          "speaker": "硫磺火",
-          "content": "看来是群发的..."
+          "speaker": "Sulfur Fire",
+          "content": "Looks like he sent it to everyone..."
         },
         {
-          "speaker": "硫磺火",
-          "content": "我觉得这个人很可疑。组织规定每个炼金术师分配到的仪式材料都是有固定份额的，禁止彼此私下交易。"
+          "speaker": "Sulfur Fire",
+          "content": "I think this guy is suspicious. The Organization assigns a fixed quota of ritual materials to each alchemist and forbids them from trading with one another privately."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "你是觉得，他可能在偷偷售卖炼金术用到的材料？"
+          "speaker": "Spring Passed Me By",
+          "content": "You think he might be secretly selling materials used in alchemy?"
         },
         {
-          "speaker": "硫磺火",
-          "content": "没错。可以请你帮我调查一下他吗？"
+          "speaker": "Sulfur Fire",
+          "content": "Exactly. Could you help me investigate him?"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "没问题。"
+          "speaker": "Spring Passed Me By",
+          "content": "No problem."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "[图片已过期，无法查看]"
+          "speaker": "Spring Passed Me By",
+          "content": "[Image expired and can no longer be viewed]"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "这是他的店铺小程序的二维码。我大致看了下，没找到炼金术材料，不过还需要进一步确认才行。"
+          "speaker": "Spring Passed Me By",
+          "content": "This is the QR code for his store's mini app. I took a quick look and didn't find any alchemical materials, but we need to investigate further."
         },
         {
-          "speaker": "硫磺火",
-          "content": "怎么卖这么贵！？这人有病吧！？"
+          "speaker": "Sulfur Fire",
+          "content": "Why is he charging so much!? Is this guy crazy!?"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "我买他的东西来调查，用到的这笔钱可以报销吗... 这也不是笔小数目..."
+          "speaker": "Spring Passed Me By",
+          "content": "I bought some of his stuff for the investigation. Can I get reimbursed...? It wasn't exactly cheap..."
         },
         {
-          "speaker": "硫磺火",
-          "content": "我帮你问问上级吧，星币那边应该还是比较好说话的。"
+          "speaker": "Sulfur Fire",
+          "content": "I'll ask my supervisor. The people in Pentacles should be pretty reasonable."
         }
       ]
     },
     {
-      "time": "七个月前",
+      "time": "Seven months ago",
       "content": [
         {
-          "speaker": "偏我来时不逢春",
-          "content": "组长，有急事请你帮忙！"
+          "speaker": "Spring Passed Me By",
+          "content": "Team Lead, I need your help urgently!"
         },
         {
-          "speaker": "硫磺火",
-          "content": "怎么了怎么了？"
+          "speaker": "Sulfur Fire",
+          "content": "What's wrong? What happened?"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "我这个老年人，也不太会用电脑。最近我下载了一个软件，结果不知道为什么，电脑上一些乱七八糟的软件接二连三地冒出来，害得我电脑直接死机了，内存也没了！而且这些软件删都删不掉！"
+          "speaker": "Spring Passed Me By",
+          "content": "I'm old and not very good with computers. I downloaded a program recently, and for some reason all kinds of junk software started appearing one after another. My computer froze, and it ran out of memory! I can't even uninstall those programs!"
         },
         {
-          "speaker": "硫磺火",
-          "content": "哎呀，这是遇上流氓软件了！"
+          "speaker": "Sulfur Fire",
+          "content": "Oh no, you got hit by some malware!"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "这样我电脑就没法用了，搜了半天教程，都没法解决，最后就只能重装系统了。"
+          "speaker": "Spring Passed Me By",
+          "content": "I couldn't use my computer after that. I searched for tutorials for ages, but nothing worked, so I had to reinstall the operating system."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "问题来了，之前我在浏览器里收藏了我们组织的内网网址，每次直接在收藏夹里找就可以了。但现在我重装系统了，安装了新的浏览器，之前的收藏夹就看不到了。所以，现在我不知道组织的网址，没办法登进去了……"
+          "speaker": "Spring Passed Me By",
+          "content": "Here's the problem: I had bookmarked our Organization's intranet address in my browser, so I could always find it in my bookmarks. But after reinstalling the system and installing a new browser, I can't see my old bookmarks. Now I don't know the Organization's web address, so I can't log in..."
         },
         {
-          "speaker": "硫磺火",
-          "content": "这好办，稍等一下，我把链接发给你。"
+          "speaker": "Sulfur Fire",
+          "content": "That's easy. Give me a second and I'll send you the link."
         },
         {
-          "speaker": "硫磺火",
+          "speaker": "Sulfur Fire",
           "type": "link",
-          "content": "[分享链接：帕拉恩度]",
-          "link_text": "[分享链接：帕拉恩度]",
+          "content": "[Shared link: Palandu]",
+          "link_text": "[Shared link: Palandu]",
           "href": "https://cybera1chemist.github.io/palandu/"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "多谢组长！"
+          "speaker": "Spring Passed Me By",
+          "content": "Thanks, Team Lead!"
         },
         {
-          "speaker": "硫磺火",
-          "content": "不客气！"
+          "speaker": "Sulfur Fire",
+          "content": "You're welcome!"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "等一下，我又发现一个新的问题。"
+          "speaker": "Spring Passed Me By",
+          "content": "Wait, I've run into another problem."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "之前我每次进这个网站，不用输入账号密码就自动登录了，所以我就没有记。现在用这个新的浏览器，它又要求我输入账号密码了……"
+          "speaker": "Spring Passed Me By",
+          "content": "Before, this site logged me in automatically without asking for a username or password, so I never wrote them down. Now this new browser is asking me to enter them..."
         },
         {
-          "speaker": "硫磺火",
-          "content": "啊……"
+          "speaker": "Sulfur Fire",
+          "content": "Ah..."
         },
         {
-          "speaker": "硫磺火",
-          "content": "组织规定的账号密码都是一些随机的乱码，确实比较难记。"
+          "speaker": "Sulfur Fire",
+          "content": "The Organization assigns random strings as usernames and passwords. They really are hard to remember."
         },
         {
-          "speaker": "硫磺火",
-          "content": "我帮你想想办法！"
+          "speaker": "Sulfur Fire",
+          "content": "I'll figure something out!"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "真的是太麻烦你啦！"
+          "speaker": "Spring Passed Me By",
+          "content": "Thank you so much for the trouble!"
         },
         {
-          "speaker": "硫磺火",
-          "content": "账号：42305923"
+          "speaker": "Sulfur Fire",
+          "content": "Username: 42305923"
         },
         {
-          "speaker": "硫磺火",
-          "content": "密码：f2kg9ai5nr "
+          "speaker": "Sulfur Fire",
+          "content": "Password: f2kg9ai5nr "
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "好的，谢谢组长！真是帮了大忙了！"
+          "speaker": "Spring Passed Me By",
+          "content": "All right, thanks, Team Lead! You've been a huge help!"
         }
       ]
     },
     {
-      "time": "三个月前",
+      "time": "Three months ago",
       "content": [
         {
-          "speaker": "偏我来时不逢春",
-          "content": "组长，你看了那篇帖子吗？"
+          "speaker": "Spring Passed Me By",
+          "content": "Team Lead, did you see that post?"
         },
         {
-          "speaker": "硫磺火",
-          "content": "你是说今天早上讨论帕拉恩度的不合理规定的帖子？"
+          "speaker": "Sulfur Fire",
+          "content": "You mean the post from this morning about Palandu's unreasonable rules?"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "没错，不过它现在已经被删除了。"
+          "speaker": "Spring Passed Me By",
+          "content": "That's the one, but it's been deleted now."
         },
         {
-          "speaker": "硫磺火",
-          "content": "那篇帖子的讨论热度那么高，想不注意都难。"
+          "speaker": "Sulfur Fire",
+          "content": "That post got so much attention. It was hard not to notice."
         },
         {
-          "speaker": "硫磺火",
-          "content": "最初还只是在吐槽自己遇到的各种要求和自己面对的压力，到后面竟然有人开始思考要如何反抗帕拉恩度了，甚至还在号召别人加入。"
+          "speaker": "Sulfur Fire",
+          "content": "At first, people were just complaining about the various demands and pressures they faced. Then some of them started thinking about how to resist Palandu and even calling on others to join them."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "以前从来没见到有这种事发生……真是可怕的势头。"
+          "speaker": "Spring Passed Me By",
+          "content": "I've never seen anything like this before... It's frightening how quickly it's growing."
         },
         {
-          "speaker": "硫磺火",
-          "content": "虽然帖子已经删除，不过我截图留存了，已经递交给圣杯骑士了。不过这是个匿名贴，恐怕也查不出什么。"
+          "speaker": "Sulfur Fire",
+          "content": "The post has been deleted, but I saved a screenshot and submitted it to the Knight of Cups. Still, it was anonymous, so we probably won't find out much."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "其实……"
+          "speaker": "Spring Passed Me By",
+          "content": "Actually..."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "我看了那些炼金术师说的话，感觉我们组织是不是确实做的有些过了？"
+          "speaker": "Spring Passed Me By",
+          "content": "After reading what those alchemists said, I wonder if our Organization really has gone too far."
         },
         {
-          "speaker": "硫磺火",
-          "content": "停停停！"
+          "speaker": "Sulfur Fire",
+          "content": "Stop, stop, stop!"
         },
         {
-          "speaker": "硫磺火",
-          "content": "奶奶您在说什么呢，你这话可千万别跟组织里其他人说，尤其是我们部门的人。"
+          "speaker": "Sulfur Fire",
+          "content": "Grandma, what are you saying? Don't repeat that to anyone else in the Organization, especially not to anyone in our division."
         },
         {
-          "speaker": "硫磺火",
-          "content": "您忘了自己入职的时候也经历了烙印仪式了吗？说不利于组织团结的话，是非常危险的。"
+          "speaker": "Sulfur Fire",
+          "content": "Have you forgotten that you went through the Marking Ritual when you joined? Saying anything that undermines unity in the Organization is very dangerous."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "……"
+          "speaker": "Spring Passed Me By",
+          "content": "..."
         },
         {
-          "speaker": "硫磺火",
-          "content": "炼金术师是一群掌握了邪恶禁术的危险人物，组织对他们严加管理，是为了预防他们做出危害社会的事。如果没有人约束他们的力量，迟早会有一天酿成巨大的灾祸。组织只是在做有利于全世界的事情而已。"
+          "speaker": "Sulfur Fire",
+          "content": "Alchemists are dangerous people who have mastered evil forbidden arts. The Organization keeps them under strict control to prevent them from harming society. If no one restrained their power, they would eventually cause a terrible disaster. The Organization is only doing what's best for the whole world."
         }
       ]
     },
     {
-      "time": "一个月前",
+      "time": "One month ago",
       "content": [
         {
-          "speaker": "硫磺火",
-          "content": "明明反抗势力的主要成员都已经落网了，怎么还要继续调查残党啊，真是累了。"
+          "speaker": "Sulfur Fire",
+          "content": "The resistance movement's main members have already been captured. Why do we still have to investigate the remnants? I'm exhausted."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "组织大概是怕他们死灰复燃吧。"
+          "speaker": "Spring Passed Me By",
+          "content": "The Organization is probably afraid they'll rise again."
         },
         {
-          "speaker": "硫磺火",
-          "content": "是啊，毕竟以太老大的计划太重要了，绝对不能让人扰乱。"
+          "speaker": "Sulfur Fire",
+          "content": "Yeah. Boss Aether's plan is too important. We absolutely can't let anyone disrupt it."
         }
       ]
     },
     {
-      "time": "两周前",
+      "time": "Two weeks ago",
       "content": [
         {
-          "speaker": "偏我来时不逢春",
-          "content": "组长，你对萌萌小兔兔宝宝怎么看？"
+          "speaker": "Spring Passed Me By",
+          "content": "Team Lead, what do you think of Cute Little Rabbit Baby?"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "我觉得他很可疑，但是又没找到什么证据。"
+          "speaker": "Spring Passed Me By",
+          "content": "I think he's suspicious, but I haven't found any evidence."
         },
         {
-          "speaker": "硫磺火",
-          "content": "他呀，我觉得不像。"
+          "speaker": "Sulfur Fire",
+          "content": "Him? I don't think so."
         },
         {
-          "speaker": "硫磺火",
-          "content": "据我对他的观察，此人成天只会在论坛里面发表一些嘴欠言论，也不参与什么正经的炼金术讨论，而且自私自利，贪生怕死，不像是会参与谋划反抗计划的人。"
+          "speaker": "Sulfur Fire",
+          "content": "From what I've seen, all he does is make snide comments on the forum. He never joins any serious discussions about alchemy. He's selfish and afraid of dying, so he doesn't seem like someone who'd help plan a resistance."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "可是，他是论坛里唯一一个还没被清洗的管理员吧？我还是觉得不太放心。"
+          "speaker": "Spring Passed Me By",
+          "content": "But isn't he the only administrator on the forum who hasn't been purged? I still don't feel at ease."
         },
         {
-          "speaker": "硫磺火",
-          "content": "也是哦。"
+          "speaker": "Sulfur Fire",
+          "content": "That's true."
         },
         {
-          "speaker": "硫磺火",
-          "content": "要是你想继续调查他，我当然也不拦你，不过我还是觉得，比起这家伙，还有其他更值得注意的炼金术师。"
+          "speaker": "Sulfur Fire",
+          "content": "If you want to keep investigating him, I won't stop you. But I still think there are other alchemists worth paying more attention to."
         }
       ]
     },
     {
-      "time": "昨天",
+      "time": "Yesterday",
       "content": [
         {
-          "speaker": "硫磺火",
-          "content": "不用再调查萌萌小兔兔宝宝这个人了。"
+          "speaker": "Sulfur Fire",
+          "content": "There's no need to investigate Cute Little Rabbit Baby anymore."
         },
         {
-          "speaker": "硫磺火",
-          "content": "我们部门的其他人找到了他参与反抗计划的证据。今天发布了下一批清洗名单，里面就有他，估计权杖部门这几天就会行动了。"
+          "speaker": "Sulfur Fire",
+          "content": "The others in our division found evidence that he was involved in the resistance plan. The next Purge list was released today, and he's on it. The Wands Division will probably act within the next few days."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "又清洗一批呀。论坛里面说话的人越来越少，我还有点不习惯。"
+          "speaker": "Spring Passed Me By",
+          "content": "Another Purge... There are fewer and fewer people speaking on the forum. I'm still not used to it."
         },
         {
-          "speaker": "硫磺火",
-          "content": "应该没有更多反抗分子要调查了吧……"
+          "speaker": "Sulfur Fire",
+          "content": "There shouldn't be any more resistance members to investigate..."
         },
         {
-          "speaker": "硫磺火",
-          "content": "我们一直当间谍也挺累的，我想休息休息了……"
+          "speaker": "Sulfur Fire",
+          "content": "Being spies all this time has been exhausting. I want to take a break..."
         }
       ]
     }

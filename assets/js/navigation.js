@@ -9,20 +9,20 @@
 
   navigationHost.innerHTML = `
     <header class="site-header">
-      <a class="brand" href="${projectRoot.href}" target="_self" aria-label="炼金术师论坛主页">
+      <a class="brand" href="${projectRoot.href}" target="_self" aria-label="The Alchemist Forum home">
         <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="brand-copy"><strong>炼金术师论坛</strong></span>
+        <span class="brand-copy"><strong>The Alchemist Forum</strong></span>
       </a>
       <div class="account-menu">
         <button class="account-trigger" type="button" aria-expanded="false">
-          <img src="${new URL("assets/images/rabbit_avatar.jpg", projectRoot).href}" alt="" data-profile-user-id="0" data-profile-route-id="${adminProfileRouteId}" title="查看萌萌小兔兔宝宝的个人主页">
-          <span class="account-name">【管理员】萌萌小兔兔宝宝</span>
+          <img src="${new URL("assets/images/rabbit_avatar.jpg", projectRoot).href}" alt="" data-profile-user-id="0" data-profile-route-id="${adminProfileRouteId}" title="View Cute Little Rabbit Baby's profile">
+          <span class="account-name">[Administrator] Cute Little Rabbit Baby</span>
           <span class="chevron" aria-hidden="true">⌄</span>
         </button>
         <div class="account-dropdown">
-          <a href="${new URL(`pages/user.html?u=${adminProfileRouteId}`, projectRoot).href}">个人主页 <span>↗</span></a>
-          <a href="${new URL("pages/admin.html", projectRoot).href}">管理员功能 <span>↗</span></a>
-          <button type="button" data-logout>退出登录 <span>⇥</span></button>
+          <a href="${new URL(`pages/user.html?u=${adminProfileRouteId}`, projectRoot).href}">Profile <span>↗</span></a>
+          <a href="${new URL("pages/admin.html", projectRoot).href}">Admin Tools <span>↗</span></a>
+          <button type="button" data-logout>Log Out <span>⇥</span></button>
         </div>
       </div>
     </header>
@@ -47,7 +47,7 @@
       const toast = document.querySelector(".toast");
       if (!toast) return;
 
-      toast.textContent = "该页面正在建设中，先看看论坛主页吧。";
+      toast.textContent = "This page is under construction. Check out the forum home page instead.";
       toast.classList.add("is-visible");
       window.clearTimeout(window.navigationToastTimeout);
       window.navigationToastTimeout = window.setTimeout(() => {

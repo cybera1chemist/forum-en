@@ -1,53 +1,53 @@
 {
-  "speaker1": "硫磺火",
-  "speaker2": "核突",
+  "speaker1": "Sulfur Fire",
+  "speaker2": "Wat Dat",
   "dialogs": [
     {
-      "time": "两年前",
+      "time": "Two years ago",
       "content": [
         {
-          "speaker": "核突",
-          "content": "道友，冒昧叨扰。"
+          "speaker": "Wat Dat",
+          "content": "Greetings, fellow Daoist. I hope you don't mind the interruption."
         },
         {
-          "speaker": "核突",
-          "content": "贫道近日整理了一批随身法器，有开过光的转运手链、镇宅平安符、五行调和串珠等物，皆是难得的好货。讲究的便是一个缘字，物件与人合，则诸事顺遂；物件与人不合，再贵也是枉然。"
+          "speaker": "Wat Dat",
+          "content": "This humble Taoist has recently gathered a collection of personal ritual objects: consecrated good-luck bracelets, protective home talismans, beads for balancing the Five Elements, and other rare treasures. What matters is affinity: when an object and its owner are suited to each other, all goes smoothly; when they aren't, even the most expensive object is useless."
         },
         {
-          "speaker": "核突",
-          "content": "眼下贫道手头周转，故以低价转予有缘之人，价格远低于市面。若道友近日恰逢运势不济、诸事缠身，不妨来瞧一瞧。买卖不成也无妨，结个善缘总是好的。"
+          "speaker": "Wat Dat",
+          "content": "This humble Taoist needs some cash at the moment, so I'm offering them at a low price to those who are meant to have them—far below the going rate. If your luck has been poor lately and troubles keep piling up, fellow Daoist, why not take a look? No worries if you don't buy anything; making a good connection is worthwhile too."
         },
         {
-          "speaker": "核突",
-          "content": "有意请回信，先到先得，莫待缘尽空叹。"
+          "speaker": "Wat Dat",
+          "content": "If you're interested, please reply. First come, first served—don't wait until the opportunity has passed."
         },
         {
-          "speaker": "硫磺火",
+          "speaker": "Sulfur Fire",
           "content": "TD"
         }
       ]
     },
     {
-      "time": "一年前",
+      "time": "One year ago",
       "content": [
         {
-          "speaker": "核突",
-          "content": "这位道友，近来可好？"
+          "speaker": "Wat Dat",
+          "content": "How have you been, fellow Daoist?"
         },
         {
-          "speaker": "核突",
-          "content": "贫道手中尚有一批珍藏药材，皆为平日四处寻访所得，内有几味少见的山野异草，寻常药铺未必能见。药有药性，草有草灵，识货之人自然明白其中门道。"
+          "speaker": "Wat Dat",
+          "content": "This humble Taoist still has a collection of rare medicinal herbs, gathered during my travels. Some are unusual wild plants that ordinary pharmacies may never carry. Every medicine has its properties, and every plant its spirit; those who know quality will understand."
         },
         {
-          "speaker": "核突",
-          "content": "近日因有别事要办，现忍痛低价出手。无论是供奉收藏、研究古方，还是单纯对这些奇门草木感兴趣，都可以来问问。具体品类与价格，私下详谈，合眼缘的还可再商量。"
+          "speaker": "Wat Dat",
+          "content": "I have other business to attend to, so I'm reluctantly selling them at a low price. Whether you'd like to collect them, study ancient remedies, or are simply interested in unusual plants, feel free to ask. We can discuss the types and prices privately, and if we get along, there's room to negotiate."
         },
         {
-          "speaker": "核突",
-          "content": "世间万物皆讲缘法，今日遇见便是缘分。道友若有兴趣，尽早回复，贫道可不敢保证这些东西会在手里留多久。"
+          "speaker": "Wat Dat",
+          "content": "Everything in this world depends on affinity; meeting today is fate. If you're interested, fellow Daoist, reply soon. I can't promise these things will stay in my hands for long."
         },
         {
-          "speaker": "硫磺火",
+          "speaker": "Sulfur Fire",
           "content": "TD"
         }
       ]

@@ -6,96 +6,96 @@ const UNLOCKED_USERS_STORAGE_KEY = "alchemist-forum-unlocked-users";
 const projectRoot = new URL("../../", document.currentScript.src);
 
 const HOME_OPTIONS = [
-  ["安徽", "安徽省"],
-  ["澳门", "澳门特别行政区"],
-  ["北京", "北京市"],
-  ["重庆", "重庆市"],
-  ["福建", "福建省"],
-  ["甘肃", "甘肃省"],
-  ["广东", "广东省"],
-  ["广西", "广西壮族自治区"],
-  ["贵州", "贵州省"],
-  ["海南", "海南省"],
-  ["河北", "河北省"],
-  ["河南", "河南省"],
-  ["黑龙江", "黑龙江省"],
-  ["湖北", "湖北省"],
-  ["湖南", "湖南省"],
-  ["吉林", "吉林省"],
-  ["江苏", "江苏省"],
-  ["江西", "江西省"],
-  ["辽宁", "辽宁省"],
-  ["内蒙古", "内蒙古自治区"],
-  ["宁夏", "宁夏回族自治区"],
-  ["青海", "青海省"],
-  ["陕西", "陕西省"],
-  ["山东", "山东省"],
-  ["上海", "上海市"],
-  ["山西", "山西省"],
-  ["四川", "四川省"],
-  ["台湾", "台湾省"],
-  ["天津", "天津市"],
-  ["香港", "香港特别行政区"],
-  ["新疆", "新疆维吾尔自治区"],
-  ["西藏", "西藏自治区"],
-  ["云南", "云南省"],
-  ["浙江", "浙江省"]
+  ["Anhui", "Anhui"],
+  ["Macau", "Macao Special Administrative Region"],
+  ["Beijing", "Beijing"],
+  ["Chongqing", "Chongqing"],
+  ["Fujian", "Fujian"],
+  ["Gansu", "Gansu"],
+  ["Guangdong", "Guangdong"],
+  ["Guangxi", "Guangxi Zhuang Autonomous Region"],
+  ["Guizhou", "Guizhou"],
+  ["Hainan", "Hainan"],
+  ["Hebei", "Hebei"],
+  ["Henan", "Henan"],
+  ["Heilongjiang", "Heilongjiang"],
+  ["Hubei", "Hubei"],
+  ["Hunan", "Hunan"],
+  ["Jilin", "Jilin"],
+  ["Jiangsu", "Jiangsu"],
+  ["Jiangxi", "Jiangxi"],
+  ["Liaoning", "Liaoning"],
+  ["Inner Mongolia", "Inner Mongolia Autonomous Region"],
+  ["Ningxia", "Ningxia Hui Autonomous Region"],
+  ["Qinghai", "Qinghai"],
+  ["Shaanxi", "Shaanxi"],
+  ["Shandong", "Shandong"],
+  ["Shanghai", "Shanghai"],
+  ["Shanxi", "Shanxi"],
+  ["Sichuan", "Sichuan"],
+  ["Taiwan", "Taiwan"],
+  ["Tianjin", "Tianjin"],
+  ["Hong Kong", "Hong Kong Special Administrative Region"],
+  ["Xinjiang", "Xinjiang Uyghur Autonomous Region"],
+  ["Tibet", "Tibet Autonomous Region"],
+  ["Yunnan", "Yunnan"],
+  ["Zhejiang", "Zhejiang"]
 ];
 
 const PROFESSION_CATEGORIES = [
   {
-    name: "文化与创作",
+    name: "Arts and Culture",
     options: [
-      "漫画家", "小说家", "音乐制作人", "摄影师", "导演", "演员", "记者",
-      "翻译", "文物修复师", "游戏制作人"
+      "Comic Artist", "Novelist", "Music Producer", "Photographer", "Director", "Actor", "Journalist",
+      "Translator", "Art Conservator", "Video Game Producer"
     ]
   },
   {
-    name: "科技与研究",
+    name: "Science and Research",
     options: [
-      "程序员", "社会科学家", "数据分析师", "天文学家", "生物学家",
-      "地质学家", "考古学家", "历史学家", "气象学家", "食品安全检验员"
+      "Programmer", "Social Scientist", "Data Analyst", "Astronomer", "Biologist",
+      "Geologist", "Archaeologist", "Historian", "Meteorologist", "Food Safety Inspector"
     ]
   },
   {
-    name: "商业与组织",
+    name: "Business and Organizations",
     options: [
-      "企业家", "会计师", "金融分析师", "银行柜员", "市场营销专员",
-      "人力资源专员", "销售代表", "公关专员", "客服专员", "产品经理"
+      "Entrepreneur", "Accountant", "Financial Analyst", "Bank Teller", "Marketing Specialist",
+      "Human Resources Specialist", "Sales Representative", "Public Relations Specialist", "Customer Service Representative", "Product Manager"
     ]
   },
   {
-    name: "医疗与健康",
+    name: "Healthcare",
     options: [
-      "医生", "护士", "药剂师", "兽医", "营养师",
-      "物理治疗师", "验光师", "助产士"
+      "Doctor", "Nurse", "Pharmacist", "Veterinarian", "Nutritionist",
+      "Physical Therapist", "Optometrist", "Midwife"
     ]
   },
   {
-    name: "法律与公共服务",
+    name: "Law and Public Service",
     options: [
-      "律师", "法官", "警察", "消防员", "军人", "社会工作者",
-      "外交官", "公证员"
+      "Lawyer", "Judge", "Police Officer", "Firefighter", "Military Personnel", "Social Worker",
+      "Diplomat", "Notary Public"
     ]
   },
   {
-    name: "教育与知识服务",
+    name: "Education and Knowledge Services",
     options: [
-      "中小学教师", "图书管理员", "职业规划师", "博物馆讲解员",
-      "心理咨询师", "玄学顾问", "情感导师", "培训机构老师"
+      "Primary or Secondary School Teacher", "Librarian", "Career Counselor", "Museum Guide",
+      "Counseling Psychologist", "Occult Consultant", "Relationship Coach", "Training Center Instructor"
     ]
   },
   {
-    name: "餐饮与生活服务",
+    name: "Food and Personal Services",
     options: [
-      "厨师", "咖啡师", "茶艺师", "餐厅服务员", "宠物美容师",
-      "理发师", "家政服务员", "导游", "健身教练"
+      "Chef", "Barista", "Tea Ceremony Practitioner", "Restaurant Server", "Pet Groomer",
+      "Hairdresser", "Housekeeper", "Tour Guide", "Fitness Trainer"
     ]
   },
   {
-    name: "交通与物流",
+    name: "Transportation and Logistics",
     options: [
-      "飞行员", "船员", "铁路调度员", "物流专员", "空中交通管制员"
+      "Pilot", "Ship's Crew Member", "Railway Dispatcher", "Logistics Specialist", "Air Traffic Controller"
     ]
   }
 ];
@@ -134,7 +134,7 @@ function formatPostText(value) {
 async function fetchJson(url, description) {
   const response = await fetch(url);
   if (!response.ok) {
-    throw new Error(`${description}读取失败（HTTP ${response.status}）`);
+    throw new Error(`Failed to load ${description} (HTTP ${response.status}).`);
   }
   return response.json();
 }
@@ -144,7 +144,7 @@ function getUnlockedUserIds() {
   try {
     storedValue = localStorage.getItem(UNLOCKED_USERS_STORAGE_KEY);
   } catch {
-    throw new Error("浏览器无法读取解锁状态，请检查隐私或存储设置后重试。");
+    throw new Error("Couldn't read unlock status. Check your browser's privacy or storage settings and try again.");
   }
   if (storedValue === null) return new Set();
 
@@ -152,11 +152,11 @@ function getUnlockedUserIds() {
   try {
     userIds = JSON.parse(storedValue);
   } catch {
-    throw new Error("已解锁用户记录格式错误，请清除浏览器中的论坛解锁记录后重试。");
+    throw new Error("Unlocked-user data is invalid. Clear the forum's unlock records in your browser and try again.");
   }
 
   if (!Array.isArray(userIds) || userIds.some((id) => !Number.isInteger(id) || id < 1)) {
-    throw new Error("已解锁用户记录格式错误，请清除浏览器中的论坛解锁记录后重试。");
+    throw new Error("Unlocked-user data is invalid. Clear the forum's unlock records in your browser and try again.");
   }
 
   return new Set(userIds);
@@ -171,7 +171,7 @@ function unlockUser(userId) {
       JSON.stringify([...unlockedUserIds].sort((first, second) => first - second))
     );
   } catch {
-    throw new Error("浏览器无法保存解锁状态，请检查隐私或存储设置后重试。");
+    throw new Error("Couldn't save unlock status. Check your browser's privacy or storage settings and try again.");
   }
 }
 
@@ -190,8 +190,8 @@ function initializeLoginPage() {
   passwordToggle.addEventListener("click", () => {
     const reveal = passwordInput.type === "password";
     passwordInput.type = reveal ? "text" : "password";
-    passwordToggle.textContent = reveal ? "隐藏" : "显示";
-    passwordToggle.setAttribute("aria-label", reveal ? "隐藏密码" : "显示密码");
+    passwordToggle.textContent = reveal ? "Hide" : "Show";
+    passwordToggle.setAttribute("aria-label", reveal ? "Hide password" : "Show password");
   });
 
   form.addEventListener("submit", (event) => {
@@ -203,18 +203,18 @@ function initializeLoginPage() {
     const password = formData.get("password");
 
     if (username !== LOGIN_USERNAME || password !== LOGIN_PASSWORD) {
-      message.textContent = "账号或密码不正确，请检查后重试。";
+      message.textContent = "Incorrect username or password. Check your details and try again.";
       return;
     }
 
     try {
       localStorage.setItem(AUTH_STORAGE_KEY, "true");
     } catch {
-      message.textContent = "浏览器无法保存登录状态，请检查隐私或存储设置后重试。";
+      message.textContent = "Couldn't save your login. Check your browser's privacy or storage settings and try again.";
       return;
     }
 
-    message.textContent = "身份验证通过，正在建立安全连接。";
+    message.textContent = "Authentication successful. Establishing a secure connection.";
     message.classList.add("is-success");
     successOverlay.hidden = false;
     window.setTimeout(() => window.location.replace("../index.html"), 1000);
@@ -223,23 +223,23 @@ function initializeLoginPage() {
 
 async function loadForumData() {
   const [postIndex, users, anonymousIdentities] = await Promise.all([
-    fetchJson(new URL("texts/posts/index.json", projectRoot), "帖子清单"),
-    fetchJson(new URL("configs/users.json", projectRoot), "用户资料"),
-    fetchJson(new URL("configs/anonymous.json", projectRoot), "匿名身份")
+    fetchJson(new URL("texts/posts/index.json", projectRoot), "Post index"),
+    fetchJson(new URL("configs/users.json", projectRoot), "User profiles"),
+    fetchJson(new URL("configs/anonymous.json", projectRoot), "Anonymous identities")
   ]);
   const postEntries = validatePostIndex(postIndex);
   if (!Array.isArray(anonymousIdentities)) {
-    throw new Error("匿名身份配置格式错误：内容必须是数组。");
+    throw new Error("Invalid anonymous identity configuration: expected an array.");
   }
   validateAnonymousIdentities(anonymousIdentities);
 
   const posts = await Promise.all(postEntries.map(async ({ id, filename }) => {
     const post = await fetchJson(
       new URL(`texts/posts/${encodeURIComponent(filename)}`, projectRoot),
-      `帖子 ${filename}`
+      `Post ${filename}`
     );
     if (typeof post.meta?.["search-only"] !== "boolean") {
-      throw new Error(`帖子 ${filename} 的格式错误：meta["search-only"] 必须是布尔值。`);
+      throw new Error(`Invalid post ${filename}: meta["search-only"] must be a boolean.`);
     }
     validateAnonymousMapping(post, filename, anonymousIdentities);
     return { ...post, id, filename };
@@ -260,7 +260,7 @@ function validatePostIndex(postIndex) {
       || !filename.endsWith(".json")
     ))
   ) {
-    throw new Error("帖子清单格式错误：必须是由 12 位十六进制帖子 ID 映射到 JSON 文件名的对象。");
+    throw new Error("Invalid post index: expected an object mapping 12-character hexadecimal post IDs to JSON filenames.");
   }
 
   return Object.entries(postIndex).map(([id, filename]) => ({ id, filename }));
@@ -276,7 +276,7 @@ function validateAnonymousMapping(post, filename, anonymousIdentities) {
     || mapping.length !== 6
     || mapping.some((identityId) => !Number.isInteger(identityId) || !identityIds.has(identityId))
   ) {
-    throw new Error(`帖子 ${filename} 的匿名身份映射格式错误：必须包含 6 个有效匿名身份 ID。`);
+    throw new Error(`Invalid anonymous identity mapping in post ${filename}: expected 6 valid anonymous identity IDs.`);
   }
 }
 
@@ -287,7 +287,7 @@ function validateAnonymousIdentities(anonymousIdentities) {
       !identity || typeof identity.color !== "string" || !/^#[\da-f]{6}$/i.test(identity.color)
     ))
   ) {
-    throw new Error("匿名身份配置格式错误：每个身份都必须包含有效的六位十六进制颜色。");
+    throw new Error("Invalid anonymous identity configuration: each identity must have a valid six-digit hexadecimal color.");
   }
 }
 
@@ -316,7 +316,7 @@ function getAuthorIdentity(post, authorId, users, anonymousIdentities) {
   ) {
     const assignedIdentity = getAnonymousAssignments(post, anonymousIdentities).get(String(authorId));
     return {
-      name: assignedIdentity?.name ?? "匿名用户",
+      name: assignedIdentity?.name ?? "Anonymous User",
       avatarPath: assignedIdentity?.avatar_path ?? null,
       color: assignedIdentity?.color ?? null,
       userId: null
@@ -324,7 +324,7 @@ function getAuthorIdentity(post, authorId, users, anonymousIdentities) {
   }
 
   return {
-    name: author?.nickname ?? "未知用户",
+    name: author?.nickname ?? "Unknown User",
     avatarPath: author?.avatar_path ?? (Number(authorId) === 0 ? "assets/images/rabbit_avatar.jpg" : null),
     userId: Number(authorId),
     routeId: author?.route_id ?? null
@@ -339,15 +339,15 @@ function renderPosts(posts, selectedBoard, users, anonymousIdentities, fakePosts
   const postList = document.querySelector("#recent-posts");
   const filteredPosts = posts
     .filter((post) => post.meta?.["search-only"] === false)
-    .filter((post) => selectedBoard === "all" || (post.meta?.board || "未分类") === selectedBoard);
+    .filter((post) => selectedBoard === "all" || (post.meta?.board || "Uncategorized") === selectedBoard);
   const filteredFakePosts = fakePosts.filter((post) => (
     selectedBoard === "all" || post.board === selectedBoard
   ));
 
   if (filteredPosts.length === 0 && filteredFakePosts.length === 0) {
     const emptyMessage = selectedBoard === "all"
-      ? "还没有近期讨论。"
-      : `「${escapeHTML(selectedBoard)}」版块暂时还没有讨论。`;
+      ? "No recent discussions yet."
+      : `There are no discussions in "${escapeHTML(selectedBoard)}" yet.`;
     postList.innerHTML = `<div class="empty-row">${emptyMessage}</div>`;
     return;
   }
@@ -358,11 +358,11 @@ function renderPosts(posts, selectedBoard, users, anonymousIdentities, fakePosts
 function renderPostList(postList, posts, users, anonymousIdentities, fakePosts = []) {
   const realPostRows = posts.map((post) => {
     const meta = post.meta ?? {};
-    const title = escapeHTML(meta.title || "未命名帖子");
-    const board = escapeHTML(meta.board || "未分类");
+    const title = escapeHTML(meta.title || "Untitled Post");
+    const board = escapeHTML(meta.board || "Uncategorized");
     const authorName = escapeHTML(getAuthorName(post, users, anonymousIdentities));
     const replyCount = Array.isArray(post.replies) ? post.replies.length : 0;
-    const pinned = meta.pinned ? '<span class="post-tag post-tag--pinned">置顶</span>' : "";
+    const pinned = meta.pinned ? '<span class="post-tag post-tag--pinned">Pinned</span>' : "";
     const postUrl = new URL("pages/post.html", projectRoot);
     postUrl.searchParams.set("p", post.id);
 
@@ -371,9 +371,9 @@ function renderPostList(postList, posts, users, anonymousIdentities, fakePosts =
         <div class="post-main">
           <div class="post-meta">${pinned}<span class="post-tag">${board}</span></div>
           <a class="post-title" href="${escapeHTML(postUrl.href)}">${title}</a>
-          <p class="post-author">楼主：${authorName}</p>
+          <p class="post-author">OP: ${authorName}</p>
         </div>
-        <span class="post-count">${replyCount} 回复</span>
+        <span class="post-count">${replyCount} ${replyCount === 1 ? "reply" : "replies"}</span>
       </article>
     `;
   });
@@ -382,9 +382,9 @@ function renderPostList(postList, posts, users, anonymousIdentities, fakePosts =
       <div class="post-main">
         <div class="post-meta"><span class="post-tag">${escapeHTML(post.board)}</span></div>
         <span class="post-title post-title--fake">${escapeHTML(post.title)}</span>
-        <p class="post-author">楼主：${escapeHTML(post.authorName)}</p>
+        <p class="post-author">OP: ${escapeHTML(post.authorName)}</p>
       </div>
-      <span class="post-count">${post.replyCount} 回复</span>
+      <span class="post-count">${post.replyCount} ${post.replyCount === 1 ? "reply" : "replies"}</span>
     </article>
   `);
   postList.innerHTML = [...realPostRows, ...fakePostRows].join("");
@@ -417,7 +417,7 @@ function validateFakePosts(data, anonymousIdentities) {
       || post.replyCount < 0
     ))
   ) {
-    throw new Error("假帖清单格式错误：每条假帖必须包含有效版块、标题、匿名楼主 ID 和非负回复数。");
+    throw new Error("Invalid fake post list: each post must have a valid board, title, anonymous author ID, and non-negative reply count.");
   }
 
   return data.posts.map((post) => ({
@@ -445,7 +445,7 @@ function initializeSearchForm(form) {
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     if (!normalizeSearchText(input.value)) {
-      showToast("请输入要搜索的关键词。");
+      showToast("Enter a keyword to search.");
       input.focus();
       return;
     }
@@ -466,10 +466,10 @@ function initializeHomePage() {
   let users = {};
   let anonymousIdentities = [];
   let homeFakePosts = [];
-  let selectedBoard = "兴趣爱好";
+  let selectedBoard = "Interests";
   Promise.all([
     loadForumData(),
-    fetchJson(new URL("texts/posts/fake-posts.json", projectRoot), "假帖清单")
+    fetchJson(new URL("texts/posts/fake-posts.json", projectRoot), "Fake post list")
   ]).then(([loadedPosts, fakePostData]) => {
     posts = loadedPosts.posts;
     users = loadedPosts.users;
@@ -477,7 +477,7 @@ function initializeHomePage() {
     homeFakePosts = validateFakePosts(fakePostData, anonymousIdentities);
     renderPosts(posts, selectedBoard, users, anonymousIdentities, homeFakePosts);
   }).catch((error) => {
-    document.querySelector("#recent-posts").innerHTML = `<div class="error-row">${escapeHTML(error.message)}<br>请通过静态网页服务器打开论坛，以允许浏览器读取 JSON 文件。</div>`;
+    document.querySelector("#recent-posts").innerHTML = `<div class="error-row">${escapeHTML(error.message)}<br>Open the forum through a static web server to allow the browser to read JSON files.</div>`;
   });
 
   initializeSearchForm(document.querySelector("[data-search-form]"));
@@ -512,28 +512,28 @@ async function initializeSearchPage() {
 
   const normalizedQuery = normalizeSearchText(query);
   if (!normalizedQuery) {
-    summary.textContent = "请输入关键词，搜索相关帖子。";
-    results.innerHTML = '<div class="empty-row">输入关键词后即可查找帖子。</div>';
+    summary.textContent = "Enter a keyword to find related posts.";
+    results.innerHTML = '<div class="empty-row">Enter a keyword to search.</div>';
     return;
   }
-  summary.textContent = `与「${query.trim()}」有关的帖子有：`;
+  summary.textContent = `Posts related to "${query.trim()}":`;
 
   try {
     const { posts, users, anonymousIdentities } = await loadForumData();
     const matches = searchPosts(posts, query);
     if (matches.length === 0) {
-      results.innerHTML = '<div class="empty-row">没有找到匹配该关键词的帖子。</div>';
+      results.innerHTML = '<div class="empty-row">No posts matched that keyword.</div>';
       return;
     }
     renderPostList(results, matches, users, anonymousIdentities);
   } catch (error) {
-    results.innerHTML = `<div class="error-row">${escapeHTML(error.message)}<br>请通过静态网页服务器打开论坛，以允许浏览器读取 JSON 文件。</div>`;
+    results.innerHTML = `<div class="error-row">${escapeHTML(error.message)}<br>Open the forum through a static web server to allow the browser to read JSON files.</div>`;
   }
 }
 
 function renderAuthorAvatar(identity) {
   const profileAttributes = Number.isInteger(identity.userId)
-    ? `data-profile-user-id="${identity.userId}" data-profile-route-id="${escapeHTML(identity.routeId)}" title="查看${escapeHTML(identity.name)}的个人主页"`
+    ? `data-profile-user-id="${identity.userId}" data-profile-route-id="${escapeHTML(identity.routeId)}" title="View ${escapeHTML(identity.name)}'s profile"`
     : "";
   if (identity.avatarPath) {
     const avatarUrl = escapeHTML(new URL(identity.avatarPath, projectRoot).href);
@@ -549,17 +549,17 @@ function renderAuthorAvatar(identity) {
 function renderPostDetails(post, users, anonymousIdentities) {
   const target = document.querySelector("#post-detail");
   const meta = post.meta;
-  const title = formatPostText(meta.title || "未命名帖子");
-  const board = escapeHTML(meta.board || "未分类");
+  const title = formatPostText(meta.title || "Untitled Post");
+  const board = escapeHTML(meta.board || "Uncategorized");
   const author = getAuthorIdentity(post, meta.author_id, users, anonymousIdentities);
   const authorName = escapeHTML(author.name);
-  const pinned = meta.pinned ? '<span class="post-tag post-tag--pinned">置顶</span>' : "";
+  const pinned = meta.pinned ? '<span class="post-tag post-tag--pinned">Pinned</span>' : "";
   const replies = Array.isArray(post.replies) ? post.replies : [];
 
-  document.title = `${meta.title || "帖子详情"} — 炼金术师论坛`;
+  document.title = `${meta.title || "Post"} — The Alchemist Forum`;
   target.innerHTML = `
-    <nav class="post-breadcrumb" aria-label="面包屑导航">
-      <a href="../index.html" target="_self">论坛主页</a><span aria-hidden="true">/</span><span>${board}</span>
+    <nav class="post-breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html" target="_self">Forum Home</a><span aria-hidden="true">/</span><span>${board}</span>
     </nav>
     <article class="post-detail-card">
       <header class="post-detail-heading">
@@ -567,15 +567,15 @@ function renderPostDetails(post, users, anonymousIdentities) {
         <h1>${title}</h1>
         <div class="post-detail-author">
           ${renderAuthorAvatar(author)}
-          <div><strong>${authorName}</strong><span>楼主</span></div>
+          <div><strong>${authorName}</strong><span>Original Poster</span></div>
         </div>
       </header>
       <div class="post-detail-content">${formatPostText(post.content || "")}</div>
     </article>
     <section class="post-replies" aria-labelledby="reply-heading">
       <div class="post-replies-heading">
-        <h2 id="reply-heading">全部回复</h2>
-        <span>${replies.length} 条回复</span>
+        <h2 id="reply-heading">All Replies</h2>
+        <span>${replies.length} ${replies.length === 1 ? "reply" : "replies"}</span>
       </div>
       <div class="post-reply-list">
         ${replies.length
@@ -585,19 +585,19 @@ function renderPostDetails(post, users, anonymousIdentities) {
               <article class="post-reply">
                 <div class="post-detail-author">
                   ${renderAuthorAvatar(identity)}
-                  <div><strong>${escapeHTML(identity.name)}</strong><span>${index + 2} 楼</span></div>
+                  <div><strong>${escapeHTML(identity.name)}</strong><span>Floor ${index + 2}</span></div>
                 </div>
                 <p>${formatPostText(reply.content || "")}</p>
               </article>
             `;
           }).join("")
-          : '<p class="post-replies-empty">暂时还没有回复。</p>'}
+          : '<p class="post-replies-empty">There are no replies yet.</p>'}
       </div>
     </section>
     <form class="reply-composer">
-      <label for="reply-content">参与讨论</label>
-      <textarea id="reply-content" placeholder="管理员已暂时关闭本站的回复功能~"></textarea>
-      <button type="button" disabled>发表回复</button>
+      <label for="reply-content">Join the discussion</label>
+      <textarea id="reply-content" placeholder="Replies are temporarily disabled by the administrator~"></textarea>
+      <button type="button" disabled>Post Reply</button>
     </form>
   `;
 }
@@ -611,37 +611,37 @@ async function initializePostPage() {
   const target = document.querySelector("#post-detail");
   const postId = new URLSearchParams(window.location.search).get("p");
   if (!postId) {
-    target.innerHTML = '<div class="error-row">未指定帖子。<a href="../index.html">返回论坛主页</a></div>';
+    target.innerHTML = '<div class="error-row">No post specified. <a href="../index.html">Return to the forum home page</a></div>';
     return;
   }
 
   try {
     const [postIndex, users, anonymousIdentities] = await Promise.all([
-      fetchJson(new URL("texts/posts/index.json", projectRoot), "帖子清单"),
-      fetchJson(new URL("configs/users.json", projectRoot), "用户资料"),
-      fetchJson(new URL("configs/anonymous.json", projectRoot), "匿名身份")
+      fetchJson(new URL("texts/posts/index.json", projectRoot), "Post index"),
+      fetchJson(new URL("configs/users.json", projectRoot), "User profiles"),
+      fetchJson(new URL("configs/anonymous.json", projectRoot), "Anonymous identities")
     ]);
     const postEntries = validatePostIndex(postIndex);
     const postEntry = postEntries.find((entry) => entry.id === postId);
     if (!postEntry) {
-      throw new Error("找不到这篇帖子，请从论坛主页重新选择。");
+      throw new Error("Post not found. Please choose another one from the forum home page.");
     }
     if (!Array.isArray(anonymousIdentities)) {
-      throw new Error("匿名身份配置格式错误：内容必须是数组。");
+      throw new Error("Invalid anonymous identity configuration: expected an array.");
     }
     validateAnonymousIdentities(anonymousIdentities);
 
     const post = await fetchJson(
       new URL(`texts/posts/${encodeURIComponent(postEntry.filename)}`, projectRoot),
-      `帖子 ${postEntry.filename}`
+      `Post ${postEntry.filename}`
     );
     validateAnonymousMapping(post, postEntry.filename, anonymousIdentities);
     if (!post.meta || !Array.isArray(post.replies) || typeof post.content !== "string") {
-      throw new Error(`帖子 ${postEntry.filename} 的内容格式错误。`);
+      throw new Error(`Invalid content in post ${postEntry.filename}.`);
     }
     renderPostDetails(post, users, anonymousIdentities);
   } catch (error) {
-    target.innerHTML = `<div class="error-row">${escapeHTML(error.message)}<br><a href="../index.html">返回论坛主页</a></div>`;
+    target.innerHTML = `<div class="error-row">${escapeHTML(error.message)}<br><a href="../index.html">Return to the forum home page</a></div>`;
   }
 }
 
@@ -652,9 +652,9 @@ function requireAuthentication() {
 }
 
 async function loadUsersForQuery() {
-  const userConfig = await fetchJson(new URL("configs/users.json", projectRoot), "用户资料");
+  const userConfig = await fetchJson(new URL("configs/users.json", projectRoot), "User profiles");
   if (!userConfig || typeof userConfig !== "object" || Array.isArray(userConfig)) {
-    throw new Error("用户资料格式错误：内容必须是对象。");
+    throw new Error("Invalid user profile data: expected an object.");
   }
 
   const users = Object.values(userConfig).filter((user) => Number(user?.id) !== 0);
@@ -667,7 +667,7 @@ async function loadUsersForQuery() {
     || typeof user.job !== "string"
     || typeof user.avatar_path !== "string"
   ))) {
-    throw new Error("用户资料格式错误：待查询用户必须包含昵称、性别、家乡、职业和头像路径。");
+    throw new Error("Invalid user profile data: each searchable user must include a nickname, gender, hometown, occupation, and avatar path.");
   }
 
   return users;
@@ -740,9 +740,9 @@ function renderQueriedUser(user, result) {
   const avatarUrl = escapeHTML(new URL(user.avatar_path, projectRoot).href);
 
   result.innerHTML = `
-    <p class="query-success-note">资料匹配，已解除该用户的匿名状态。</p>
+    <p class="query-success-note">User matched. Their anonymity has been lifted.</p>
     <a class="queried-user-card" href="${escapeHTML(profileUrl.href)}">
-      <img src="${avatarUrl}" alt="" data-profile-user-id="${Number(user.id)}" data-profile-route-id="${escapeHTML(user.route_id)}" title="查看${escapeHTML(user.nickname)}的个人主页">
+      <img src="${avatarUrl}" alt="" data-profile-user-id="${Number(user.id)}" data-profile-route-id="${escapeHTML(user.route_id)}" title="View ${escapeHTML(user.nickname)}'s profile">
       <span>${escapeHTML(user.nickname)}</span>
       <span class="queried-user-arrow" aria-hidden="true">↗</span>
     </a>
@@ -754,7 +754,7 @@ function initializeAdminPage() {
   if (!requireAuthentication()) return;
 
   document.querySelectorAll("[data-admin-unavailable]").forEach((button) => {
-    button.addEventListener("click", () => showToast("该功能暂时不可用。"));
+    button.addEventListener("click", () => showToast("This feature is currently unavailable."));
   });
 }
 
@@ -793,7 +793,7 @@ async function initializeUserSearchPage() {
       ));
 
       if (!user) {
-        message.textContent = "未检索到符合条件的用户";
+        message.textContent = "No users matched those details.";
         return;
       }
 

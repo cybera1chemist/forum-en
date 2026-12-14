@@ -1,78 +1,78 @@
 {
   "meta": {
-    "board": "兴趣爱好",
+    "board": "Interests",
     "isAnonymous": true,
     "pinned": false,
-    "title": "你从未品尝过的全新独创甜品！",
+    "title": "A Brand-New Dessert You've Never Tasted Before!",
     "author_id": 1,
-    "keywords": ["烹饪", "甜品", "料理", "南瓜", "西瓜", "洋葱", "浙江", "杭州"],
+    "keywords": ["cooking", "dessert", "cuisine", "pumpkin", "watermelon", "onion", "Zhejiang", "Hangzhou"],
     "search-only": false
   },
-  "content": "本大厨最近研制了一道全新的独创甜品，你们之前绝对没有吃过！\n它就是：\n南瓜蒸西瓜！！！\n我知道听起来有点奇怪，我也是花了很大功夫才说服我们餐厅的老板上架这道菜的。老板刚开始很不情愿，看在我多年主厨的面子上才同意的。没想到上架以后，销量很好嘛！哈哈！\n刚开始，顾客都是冲着好奇心点的，吃了之后才发现是真的好吃，这道菜回头客也是很多。有了别人的认可和赞赏，我*内心*其实还是蛮得意的。\n柔顺香甜的南瓜和清香脆爽的西瓜，从口感到味道，都配合得天衣无缝！本大厨还是非常有实力的！\n话说大家都有什么擅长的料理呀？本大厨可以提供免费的指导，毕竟大家都是一条船上的嘛，要互帮互助。",
+  "content": "I've recently come up with a brand-new, original dessert that none of you have ever tried before!\nIt's...\nSteamed watermelon with pumpkin!!!\nI know it sounds a little strange. It took a lot of work to convince the owner of our restaurant to put it on the menu. At first, the owner was reluctant, but agreed because of my years as head chef. I didn't expect it to sell so well! Haha!\nAt first, customers ordered it out of curiosity. After trying it, they realized it really was delicious, and plenty of them came back for more. I have to admit, all the praise and recognition made me feel rather proud *inside*.\nThe smooth, sweet pumpkin and crisp, refreshing watermelon go together perfectly, in both texture and flavor! This chef really does know their stuff!\nBy the way, what dishes are you all good at making? I can give you some free pointers. We're all in the same boat, after all, so we should help each other out.",
   "replies": [
     {
       "authorId": 5,
-      "content": "南瓜蒸西瓜真的好吃吗？我也想试试看！我不是很会做饭，最擅长的料理大概是……蛋炒饭？"
+      "content": "Is steamed watermelon with pumpkin really good? I want to try it! I'm not much of a cook. The dish I'm best at is probably... egg fried rice?"
     },
     {
       "authorId": 1,
-      "content": "蛋炒饭看似简单，其实最考验基本功。建议用水分较少的隔夜饭，炒的时候火要大，油温要够，快速翻炒打散，让每一粒米都裹上蛋液，这样炒出来才能粒粒分明、金黄干香。"
+      "content": "Egg fried rice may look simple, but it's a real test of basic skills. Use day-old rice with less moisture. Cook it over high heat with hot oil, quickly stir-frying and breaking up the grains so every one is coated in egg. That's how you get separate grains that are golden and fragrant."
     },
     {
       "authorId": 5,
-      "content": "好嘞，谢谢大厨指导！"
+      "content": "Got it. Thanks for the cooking tips, Chef!"
     },
     {
       "authorId": 4,
-      "content": "南瓜性温味甘，能补中益气；西瓜性寒味甘，清热解暑。两者结合正好一温一寒，阴阳调和，既中和了西瓜的寒凉，又能温养脾胃，大厨好心思！"
+      "content": "Pumpkin is warm and sweet, and can tonify the middle and replenish qi; watermelon is cool and sweet, and clears heat and relieves summer heat. Together, one warm and one cool, they balance yin and yang, tempering the watermelon's chill while warming and nourishing the spleen and stomach. A clever idea, Chef!"
     },
     {
       "authorId": 4,
-      "content": "至于我比较擅长的料理嘛……炸猪排饭也许能算一个？日式的那种，我能把猪排炸成金黄色脆脆的，吉良吉影吃了都说好"
+      "content": "As for what I'm good at making... does tonkatsu rice count? The Japanese kind. I can fry the pork cutlet until it's golden and crispy—Yoshikage Kira himself would approve."
     },
     {
       "authorId": 4,
-      "content": "顺带一提，我前几天刚过完生日，今年和吉良吉影一样大了"
+      "content": "By the way, I just had my birthday a few days ago. I'm the same age as Yoshikage Kira now."
     },
     {
       "authorId": 1,
-      "content": "哈哈，多谢这位懂行的朋友夸奖！日式炸猪排可是实打实的硬菜，能炸得金黄酥脆说明你对油温的把控很到位。给你个小建议：炸之前可以用刀背把猪大排的肉质拍松，断开筋膜，这样炸出来肉才不会回缩变硬，口感更嫩哦！"
+      "content": "Haha, thanks for the kind words from someone who knows their stuff! Japanese fried pork cutlet is a hearty dish, and getting it golden and crispy shows you've got the oil temperature just right. Here's a tip: before frying, pound the cutlet with the back of a knife to tenderize the meat and break the connective tissue. That way, it won't shrink and toughen up, and it'll be more tender!"
     },
     {
       "authorId": 2,
-      "content": "楼主！我想学习如何把西湖醋鱼做得好吃！"
+      "content": "OP! I want to learn how to make delicious West Lake Vinegar Fish!"
     },
     {
       "authorId": 5,
-      "content": "哈哈哈哈哈哈，那恐怕很难了"
+      "content": "Hahahahaha, that might be a bit difficult."
     },
     {
       "authorId": 4,
-      "content": "你为什么想学这个呀，难道你是杭州人？"
+      "content": "Why do you want to learn that? Are you from Hangzhou?"
     },
     {
       "authorId": 2,
-      "content": "对呀，我们的浙菜名菜竟然因为难吃而声名远扬，我想试试能不能挽救一点我们的面子……"
+      "content": "Yeah. One of the most famous dishes in Zhejiang cuisine is notorious for being awful, so I want to see if I can help save our reputation..."
     },
     {
       "authorId": 1,
-      "content": "西湖醋鱼名声被毁，纯粹是因为现在很多店做得太敷衍。这道菜极其考验厨师功底，难就难在去腥、火候和调汁。正宗的做法，草鱼得先在净水里饿养两三天排尽泥腥味；汆水时火候要精准，多一分则老，少一分则生；最关键的是最后那层糖醋芡汁，不加一滴酱油，全靠醋和糖按黄金比例熬得浓稠透亮，均匀地浇在鱼身上，流程非常复杂！"
+      "content": "West Lake Vinegar Fish got its bad reputation because so many restaurants nowadays prepare it carelessly. This dish really tests a chef's skill; the hard parts are removing the fishiness, controlling the heat, and making the sauce. In the traditional method, grass carp is kept in clean water without food for two or three days to purge its muddy taste. When blanching it, the timing has to be exact: a little too long and it's overcooked; a little too short and it's raw. The most important part is the final sweet-and-sour gravy. Not a drop of soy sauce goes in; vinegar and sugar are simmered in the perfect ratio until the sauce is thick and glossy, then poured evenly over the fish. It's a very involved process!"
     },
     {
       "authorId": 2,
-      "content": "原来如此……那我还是放弃吧……"
+      "content": "I see... Then I think I'll give up..."
     },
     {
       "authorId": 3,
-      "content": "我擅长的料理是千层面。其实千层面做起来并不复杂，无非是把面皮和馅料一层层铺好送进烤箱。这道菜要做到惊艳，重点全在于酱汁的调制。"
+      "content": "I'm good at making lasagna. It's not that complicated—just layer the pasta sheets and filling, then put it in the oven. The key to making this dish amazing is all in the sauce."
     },
     {
       "authorId": 5,
-      "content": "哦？是什么样的酱汁呀？"
+      "content": "Oh? What kind of sauce?"
     },
     {
       "authorId": 3,
-      "content": "制作肉酱时，底油爆香蒜末和切碎的洋葱是关键，洋葱炒到透明变软、释放出焦糖甜香后，再下入牛肉末和番茄膏翻炒，小火咕嘟半小时让各种风味完全融合，浓郁的酱汁就搞定了。"
+      "content": "When making the meat sauce, the key is to fry minced garlic and chopped onion in oil until fragrant. Once the onion turns soft and translucent and releases its caramel-like sweetness, add ground beef and tomato paste and stir-fry. Let it simmer over low heat for half an hour so the flavors meld together, and you'll have a rich sauce."
     }
   ],
   "anonymousIdentities": [29, 25, 44, 8, 9, 36]

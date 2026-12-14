@@ -1,30 +1,30 @@
 {
   "meta": {
-    "board": "兴趣爱好",
+    "board": "Interests",
     "isAnonymous": true,
     "pinned": false,
-    "title": "最近研究了一下不同的加密方式，分享给大家看看",
+    "title": "I've Been Looking into Different Ciphers—Here's What I Found",
     "author_id": 5,
-    "keywords": ["密码"],
+    "keywords": ["cipher"],
     "search-only": false
   },
-  "content": "最近我为了给自己的推理小说积累素材，研究了一些跟加密有关的东西，发现还挺有意思的，所以整理了一下，分享给大家看看，说不定对大家*破译*笔记也能有点帮助！\n一些比较常见的加密方式有：\n凯撒密码： 把字母表中的字母按照固定位置进行偏移替换。\n栅栏密码： 将文字按照一定规则分行排列，再按顺序读取。\n摩斯密码： 用长短不同的信号组合来表示字母和数字。\n维吉尼亚密码： 使用一串密钥，对明文进行多表替换加密。\n替换密码： 用其他字母或符号代替原来的字母，每个字符都有固定的对应关系。\n一些经典推理作品中也出现过不少有趣的加密案例。比如《福尔摩斯探案集》中的跳舞小人案，用不同姿势的小人分别代替不同的字母，属于替换密码。",
+  "content": "I've been researching ciphers to gather material for my mystery novel, and I found it pretty interesting, so I put together a few notes to share. Maybe they'll help everyone *decipher* the notes!\nSome common ciphers include:\nCaesar cipher: Shifts each letter in the alphabet by a fixed number of places.\nRail fence cipher: Arranges the text in rows according to a set pattern, then reads it in a particular order.\nMorse code: Uses combinations of long and short signals to represent letters and numbers.\nVigenère cipher: Uses a string of key letters to encrypt plaintext with a polyalphabetic substitution.\nSubstitution cipher: Replaces letters with other letters or symbols according to a fixed mapping.\nClassic detective stories have featured many interesting ciphers too. For example, \"The Adventure of the Dancing Men\" in the Sherlock Holmes stories uses men in different poses to represent different letters, making it a substitution cipher.",
   "replies": [
     {
       "authorId": 1,
-      "content": "楼主懂得可真多呀，涨知识了。"
+      "content": "You know so much, OP. I learned a lot."
     },
     {
       "authorId": 5,
-      "content": "而且，在设计推理小说中的加密手段时，还需要考虑角色的人设。不同职业和经历的人有不同思维习惯，惯常使用的加密方式也会有所不同。\n举例来说，如果一个角色是黑客，那ta可能就会使用一些和计算机有关的知识来进行加密。可能ta会给别人发了一封看似平平无奇的邮件，但收件人只需要把邮件每段的字数根据ASCII表转换成对应的字符，就可以*破译*出一串密码了。"
+      "content": "Also, when designing a cipher for a mystery novel, you need to consider the character's personality. People with different professions and backgrounds think differently, so they may use different kinds of ciphers.\nFor example, if a character is a hacker, they might use something related to computers. They could send someone an email that looks completely ordinary, but the recipient could count the characters in each paragraph and use an ASCII table to convert those counts into letters, *deciphering* a password."
     },
     {
       "authorId": 4,
-      "content": "ascii表？这是什么，我还是第一次听说。"
+      "content": "An ASCII table? What's that? I've never heard of it before."
     },
     {
       "authorId": 6,
-      "content": "ASCII 是一种字符编码标准，它给英文字母、数字和常用符号都分配了对应的数字编号，计算机就是通过这些编号来识别和处理字符的。"
+      "content": "ASCII is a character-encoding standard that assigns a corresponding number to each English letter, digit, and common symbol. Computers use these numbers to recognize and process characters."
     }
   ],
   "anonymousIdentities": [22, 30, 7, 44, 12, 35]

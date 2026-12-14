@@ -1,42 +1,42 @@
 {
   "meta": {
-    "board": "闲聊吐槽",
+    "board": "Chit-chat",
     "isAnonymous": true,
     "pinned": false,
-    "title": "好想回家好想回家好想回家好想回家",
+    "title": "I Miss Home So Much I Miss Home So Much I Miss Home So Much I Miss Home So Much",
     "author_id": 2,
-    "keywords": ["水土不服"],
+    "keywords": ["trouble acclimatizing"],
     "search-only": true
   },
-  "content": "家人们谁懂啊，去外地上大学，感觉不适应这边的气候，水土不服，每天都很折磨……\n北方这边真的特别干燥，每天都感觉皮肤很干，而且灰尘也特别多，甚至有的时候还会有沙尘暴。\n而且温差还很大，前几天明明还很热，是穿短袖出门的天气，今天又气温骤降，好冷啊。\n马上入冬了，天气还会变得更冷，真担心自己受不受得了北方呼啸的寒风啊……\n以前在家乡的时候，秋天的天气可舒服了，冬天虽然有点冷，但是也不会像北方那也严寒。\n天天上课都要被冻死了，好想回家啊啊啊啊啊，什么时候才放寒假啊！！！",
+  "content": "Does anyone else know what I mean? I went away to university and can't get used to the climate here. I'm not acclimatizing well, and every day is miserable...\nIt's really dry up here in the north. My skin feels dry every day, and there's so much dust. Sometimes we even get sandstorms.\nThe temperature swings are huge too. A few days ago it was so warm I could wear a T-shirt, and today the temperature suddenly dropped. It's freezing!\nWinter is almost here, and it's going to get even colder. I'm worried I won't be able to handle the howling northern winds...\nBack home, autumn was so comfortable. Winter was a little cold, but nowhere near as bitter as it is in the north.\nI'm freezing in class every day. I want to go home so badly!!! When will winter break get here???",
   "replies": [
     {
       "authorId": 2,
-      "content": "不过话又说回来，我们那边的夏天天气还是非常糟糕的，又热又闷，这种时候又想去北方避暑了。"
+      "content": "Then again, summers where I'm from are awful—hot and humid. At times like that, I want to escape to the north to beat the heat."
     },
     {
       "authorId": 5,
-      "content": "又怕冷又怕热，人之常情。"
+      "content": "It's only human to hate both cold and heat."
     },
     {
       "authorId": 1,
-      "content": "楼主上学别太辛苦了啊，多搞点热乎乎的东西吃，就不怕冷了。"
+      "content": "Don't push yourself too hard at school, OP. Eat more hot food and you won't feel so cold."
     },
     {
       "authorId": 6,
-      "content": "楼主是哪里人呀？听你们家乡气候跟我们很像呢，说不定我们是老乡。"
+      "content": "Where are you from, OP? The climate back home sounds a lot like ours. Maybe we're from the same place."
     },
     {
       "authorId": 2,
-      "content": "是浙江的，你也是嘛？"
+      "content": "I'm from Zhejiang. Are you too?"
     },
     {
       "authorId": 6,
-      "content": "不是，不过离得很近！是跟你们相邻的北边的省。"
+      "content": "No, but it's really close! I'm from the province just north of yours."
     },
     {
       "authorId": 2,
-      "content": "好耶，是邻居！"
+      "content": "Yay, neighbors!"
     }
   ],
   "anonymousIdentities": [17, 26, 41, 5, 33, 14]

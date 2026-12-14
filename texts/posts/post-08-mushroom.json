@@ -1,46 +1,46 @@
 {
   "meta": {
-    "board": "兴趣爱好",
+    "board": "Interests",
     "isAnonymous": true,
     "pinned": false,
-    "title": "外地游客都笨笨的",
+    "title": "Visitors from Out of Town Are So Silly",
     "author_id": 5,
-    "keywords": ["旅游", "菌子", "云南"],
+    "keywords": ["travel", "wild mushrooms", "Yunnan"],
     "search-only": true
   },
-  "content": "又到了一年一度的菌子季了，每年这个时候，都会有很多外地游客过来摘菌子。这些游客在我们云南本地人看来简直是太笨啦，哈哈，啥菌子都不认识，摘也摘不好。\n本地人从小就见惯了这些东西，什么牛肝菌、青头菌、鸡枞菌、干巴菌，而游客们看见个蘑菇就兴奋得不得了，恨不得每一朵都拍张照片发朋友圈。还经常听到有游客吐槽，说自己爬了半小时山，找了半天，最后只找到一朵菌子，还是不能吃的。哈哈哈哈，这些游客真是笨不拉叽的。",
+  "content": "It's wild mushroom season again. Every year around this time, lots of visitors come from other places to pick mushrooms. To us locals in Yunnan, these visitors seem so silly, haha. They don't recognize any of the mushrooms and can't even pick them properly.\nLocals have known these mushrooms since childhood—boletes, green-capped mushrooms, termite mushrooms, ganba mushrooms, and all kinds of others. But visitors get excited as soon as they see any old mushroom and want to take a photo of every single one to post on social media. I often hear them complain that after climbing for half an hour and searching for ages, they found only one mushroom—and it wasn't even edible. Hahahaha, visitors can be so clueless.",
   "replies": [
     {
       "authorId": 1,
-      "content": "云南的菌子确实好吃！虽然现在冷链运输已经相当成熟，但是运输和储存的时间还是会影响到口感和风味。所以，虽然现在云南野生菌火锅开的遍地都是的，但是真想吃到正宗的菌子火锅，还是得去云南呀。"
+      "content": "Yunnan mushrooms really are delicious! Cold-chain shipping is well established now, but time spent transporting and storing them still affects their texture and flavor. There are Yunnan wild mushroom hotpot restaurants everywhere these days, but if you want an authentic mushroom hotpot, you still have to go to Yunnan."
     },
     {
       "authorId": 5,
-      "content": "说的太对了！我在外地吃到的云南菌子火锅，总感觉差了点什么，没有家乡的那种味道。"
+      "content": "Exactly! The Yunnan mushroom hotpot I've had elsewhere always feels like it's missing something. It just doesn't taste like home."
     },
     {
       "authorId": 1,
-      "content": "其实菌子也不是只有火锅这一种吃饭，也并不是所有菌子都适合做火锅。像牛肝菌、鸡枞菌、青头菌、竹荪这些，是适合熬煮的；而干巴菌则更适合炒，而不是煮；松茸因为自身香气特别，更适合煎制、碳烤则做法，熬煮反而会减损它的风味。"
+      "content": "Hotpot isn't the only way to prepare mushrooms, and not every kind is suited to it. Boletes, termite mushrooms, green-capped mushrooms, and bamboo fungus are good for simmering. Ganba mushrooms are better stir-fried than boiled. Matsutake have such a distinctive aroma that they're better pan-fried or grilled over charcoal; simmering them would dull their flavor."
     },
     {
       "authorId": 5,
-      "content": "这么懂行！？"
+      "content": "You really know your stuff!"
     },
     {
       "authorId": 0,
-      "content": "看饿了(*´﹃｀*)"
+      "content": "This is making me hungry (*´﹃｀*)"
     },
     {
       "authorId": 6,
-      "content": "啊啊啊啊我也想去云南玩，除了吃蘑菇，我还想去看昆明的花市！"
+      "content": "Ahhh, I want to visit Yunnan too! Besides eating mushrooms, I want to see the flower market in Kunming!"
     },
     {
       "authorId": 5,
-      "content": "你来玩呀，我当导游~"
+      "content": "Come visit! I'll be your tour guide~"
     },
     {
       "authorId": 6,
-      "content": "我也想去，但是工作实在是忙不过来……程序员想要实现旅游自由还是太难了，呜呜。"
+      "content": "I want to go too, but I'm just too busy with work... It's so hard for a programmer to travel whenever they want. *sob*"
     }
   ],
   "anonymousIdentities": [21, 8, 43,  10, 13, 37]

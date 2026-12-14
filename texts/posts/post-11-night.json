@@ -1,38 +1,38 @@
 {
   "meta": {
-    "board": "兴趣爱好",
+    "board": "Interests",
     "isAnonymous": true,
     "pinned": false,
-    "title": "暴风雨、小猫与热草莓巧克力",
+    "title": "Storms, Kittens, and Hot Strawberry Chocolate",
     "author_id": 5,
-    "keywords": ["暴风雨", "小猫", "热草莓巧克力", "陆游", "海明威", "马克吐温", "钱钟书", "丰子恺"],
+    "keywords": ["storm", "kitten", "hot strawberry chocolate", "Lu You", "Ernest Hemingway", "Mark Twain", "Qian Zhongshu", "Feng Zikai"],
     "search-only": true
   },
-  "content": "经常觉得白天干什么事都没精神，反倒是到了夜里更容易冒出*写作*灵感。也许是因为夜里不用处理白天的琐事，是完全独属于自己的时光，所以更容易专注？\n就像是今夜，窗外风雨大作，但是我的小房间里很温暖。坐在书桌前，小台灯暖黄色的光照在稿纸上，耳机里放着lofi，桌上还有一杯热草莓巧克力——真是想不到比这更惬意的时光了。\n虽然我写的是悬疑小说，笔下都是泯灭人性丧尽天良的杀人凶手，不过大半夜写这些也不会觉得脊背发凉，因为我身边有小猫陪着。明明小猫是夜行动物，竟然每天睡得比我还早！每当*写作*累了的时候，转头看看，见到小猫睡得正香，就会觉得很安心。",
+  "content": "I often feel like I have no energy for anything during the day, but *writing* inspiration comes more easily at night. Maybe it's because I don't have to deal with daytime chores then, and the hours feel like they're entirely my own, so it's easier to focus?\nLike tonight: a storm is raging outside, but my little room is warm. I'm sitting at my desk, the warm yellow light of a small lamp falling on my manuscript. Lofi is playing in my headphones, and there's a mug of hot strawberry chocolate on the desk. I can't imagine a cozier moment.\nI write mystery novels full of utterly heartless, wicked murderers, but writing about them in the middle of the night doesn't send a chill down my spine because I have a kitten beside me. Kittens are nocturnal, yet mine goes to sleep earlier than I do every night! Whenever I get tired of *writing*, I turn around and see the kitten sleeping soundly, and it makes me feel safe.",
   "replies": [
     {
       "authorId": 2,
-      "content": "楼主，我想看你写的悬疑小说！"
+      "content": "OP, I want to read your mystery novel!"
     },
     {
       "authorId": 5,
-      "content": "才写一个开头呢，等多写一点再说~"
+      "content": "I've only written the beginning so far. Maybe when I've written a bit more~"
     },
     {
       "authorId": 3,
-      "content": "这画面真是太温馨了，像是陆游的诗照进现实了，“溪柴火软蛮毡暖，我与狸奴不出门”。"
+      "content": "That's such a cozy scene. It brings Lu You's poem to life: “The firewood burns softly, the felt blanket is warm; my cat and I stay indoors.”"
     },
     {
       "authorId": 5,
-      "content": "说起来，有很多作家都是爱猫人士呢。陆游算一个，还有海明威、马克吐温、钱钟书、丰子恺等等，钱钟书还帮他家的猫和隔壁家的猫打架呢。"
+      "content": "Come to think of it, lots of writers have loved cats—Lu You, Ernest Hemingway, Mark Twain, Qian Zhongshu, Feng Zikai, and many others. Qian Zhongshu even helped his cat fight the neighbor's cat."
     },
     {
       "authorId": 6,
-      "content": "不可以和猫打架！"
+      "content": "Don't fight with cats!"
     },
     {
       "authorId": 4,
-      "content": "我年轻的时候也经常熬夜，现在年纪大了，想熬也熬不动了，唉。"
+      "content": "I used to stay up late a lot when I was young. Now that I'm older, I can't manage it even when I want to. Sigh."
     }
   ],
   "anonymousIdentities": [29, 26, 17, 28, 6, 44]

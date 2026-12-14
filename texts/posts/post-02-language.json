@@ -1,46 +1,46 @@
 {
   "meta": {
-    "board": "闲聊吐槽",
+    "board": "Chit-chat",
     "isAnonymous": false,
     "pinned": false,
-    "title": "一些关于笔记破译的新思路",
+    "title": "Some New Ideas for Deciphering the Notes",
     "author_id": 4,
-    "keywords": ["家乡", "方言", "粤语", "广东", "四川", "语言学", "笔记", "初代炼金术士", "破译"],
+    "keywords": ["hometown", "dialect", "Cantonese", "Guangdong", "Sichuan", "linguistics", "notes", "First Alchemist", "deciphering"],
     "search-only": true
   },
-  "content": "最近我在破译笔记的时候，有了一些新的想法！分享出来给大家听听。\n众所周知，初代炼金术师的笔记使用的是一种已经失传的古老语言。其实，现在人们使用的很多语言都是同源的，就像欧洲那边，拉丁语后来分出了意大利语、法语、西班牙语这些，古英语也跟德语、荷兰语沾亲带故。 \n而在语言的演变过程中，主流语言失去的一些古代语言的特征，往往可以在一些方言中找到，例如，比如意大利的撒丁语比标准意大利语更接近拉丁语，苏格兰语里也能看到古英语的影子。 \n因此，如果想要破译初代炼金术士使用的语言，也许我们可以从一些方言下手？",
+  "content": "I've had some new ideas while deciphering the notes lately! I thought I'd share them with everyone.\nAs we all know, the First Alchemist's notes are written in an ancient language that has been lost. Many languages spoken today are related. In Europe, for example, Latin eventually gave rise to Italian, French, Spanish, and other languages, while Old English is related to German and Dutch.\nAs languages evolve, features lost from the mainstream language can sometimes be found in dialects. For example, Sardinian is closer to Latin than standard Italian, and Scots still has traces of Old English.\nSo, if we want to decipher the language used by the First Alchemist, perhaps we could start by looking at some dialects?",
   "replies": [
     {
       "authorId": 3,
-      "content": "你的思路很有道理。不仅是欧洲的语系，中国的语言演变也有类似的特征，可以在许多方言里面找到古汉语的影子。不是有学者说，古汉语的发音和粤语的发音很类似吗？"
+      "content": "That makes a lot of sense. Language evolution in China has similar features to Europe's, and traces of Old Chinese can be found in many dialects. Haven't some scholars said that the pronunciation of Old Chinese was quite similar to Cantonese?"
     },
     {
       "authorId": 4,
-      "content": "原来还有这回事！我身为广东人还是第一次听说粤语的发音和古汉语相似呢。"
+      "content": "I had no idea! I'm from Guangdong, and this is the first time I've heard that Cantonese pronunciation is similar to Old Chinese."
     },
     {
       "authorId": 6,
-      "content": "楼主，我学过一点点粤语，你的id在粤语里面不是“丑”的意思吗？"
+      "content": "OP, I've studied a little Cantonese. Doesn't your username “核突” (Wat Dat) mean “ugly” in Cantonese?"
     },
     {
       "authorId": 4,
-      "content": "这都被你发现了……"
+      "content": "You even figured that out..."
     },
     {
       "authorId": 5,
-      "content": "哈哈哈哈哈哈"
+      "content": "Hahahahaha."
     },
     {
       "authorId": 1,
-      "content": "楼主这个发现有点意思啊。说起来，我们四川话里面也有些词的读音和古汉语挺像的，比如“街”读 gai，“鞋”读 hai，“斜”读作 xia，读起古诗来，比普通话还更押韵呢。"
+      "content": "That's an interesting discovery, OP. Come to think of it, some words in Sichuanese sound a lot like Old Chinese too. For example, “街” (street) is pronounced gai, “鞋” (shoe) is hai, and “斜” (slanted) is xia. Classical poems rhyme even better in Sichuanese than in Mandarin."
     },
     {
       "authorId": 5,
-      "content": "比如，“远上寒山石径斜 ，白云深处有人家？”"
+      "content": "For example, “远上寒山石径斜 ，白云深处有人家？”"
     },
     {
       "authorId": 1,
-      "content": "对对对！"
+      "content": "Exactly!"
     }
   ],
   "anonymousIdentities": [1, 2, 3, 4, 5, 6]

@@ -1,61 +1,61 @@
 {
-  "speaker1": "偏我来时不逢春",
-  "speaker2": "小贝",
+  "speaker1": "Spring Passed Me By",
+  "speaker2": "Flossy",
   "dialogs": [
     {
-      "time": "五个月前",
+      "time": "Five months ago",
       "content": [
         {
-          "speaker": "小贝",
-          "content": "您好！我听说您是一位漫画家，所以想请教您一些问题！"
+          "speaker": "Flossy",
+          "content": "Hello! I heard you're a comic artist, and I was hoping to ask you a few questions!"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "不敢当不敢当，我只是一个爱好画画的老太太而已。小贝姑娘，你有什么想问的呀？"
+          "speaker": "Spring Passed Me By",
+          "content": "Oh, not at all. I'm just an old lady who likes to draw. What would you like to ask, Miss Flossy?"
         },
         {
-          "speaker": "小贝",
-          "content": "哈哈哈，我不是小姑娘，我是一个中年大叔。"
+          "speaker": "Flossy",
+          "content": "Hahaha, I'm not a young woman. I'm a middle-aged man."
         },
         {
-          "speaker": "小贝",
-          "content": "我女儿非要让我叫这个昵称，因为她喜欢吃肉松小贝。没办法，只能听她的咯。"
+          "speaker": "Flossy",
+          "content": "My daughter insists that I use this nickname because she loves eating floss buns. What can I do? I have to listen to her."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "原来如此！我一直都误会了，哈哈。"
+          "speaker": "Spring Passed Me By",
+          "content": "I see! I had it all wrong, haha."
         },
         {
-          "speaker": "小贝",
-          "content": "我想要咨询您的正是关于我女儿的事情。她今年上初一了，现在不是正放暑假吗，她没事就喜欢在家看看日本的*动漫*。"
+          "speaker": "Flossy",
+          "content": "I wanted to ask you about my daughter. She's in seventh grade this year, and now that it's summer vacation, she likes to watch Japanese *anime* at home in her free time."
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "那挺好的呀，学生要劳逸结合嘛。"
+          "speaker": "Spring Passed Me By",
+          "content": "That sounds nice. Students need a balance of work and rest."
         },
         {
-          "speaker": "小贝",
-          "content": "我对她的兴趣爱好向来都挺支持的，我也不反感她看*动漫*。但是，我有的时候路过，瞟到她平板的屏幕，发现她看的都是啥乱七八糟的动漫呀，里面的人长得奇形怪状的，还都是奇装异服……我就想问问您，这个年纪的小女孩，看这种*动漫*是正常的吗？"
+          "speaker": "Flossy",
+          "content": "I've always supported her interests, and I don't mind her watching *anime*. But sometimes when I walk by and glance at her tablet, I see all these weird shows she's watching. The characters look bizarre and wear strange outfits... I wanted to ask you: is it normal for a girl her age to watch this kind of *anime*?"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "这部*动漫*的名字叫什么呀？"
+          "speaker": "Spring Passed Me By",
+          "content": "What's the name of this *anime*?"
         },
         {
-          "speaker": "小贝",
-          "content": "我没怎么看过，不是太了解。好像叫什么啾啾的奇妙冒险？"
+          "speaker": "Flossy",
+          "content": "I haven't watched much of it, so I don't really know. I think it's called \"Chirp-Chirp's Bizarre Adventure\"?"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "哦，原来是啾啾呀！"
+          "speaker": "Spring Passed Me By",
+          "content": "Oh, it's \"Chirp-Chirp\"!"
         },
         {
-          "speaker": "偏我来时不逢春",
-          "content": "您放心，这部*动漫*虽然画风比较奇特，但是剧情非常优秀，是非常经典的作品。您女儿愿意看这部*动漫*，说明她品味很不错呢！"
+          "speaker": "Spring Passed Me By",
+          "content": "Don't worry. Although this *anime* has a rather unusual art style, the story is excellent, and it's a real classic. Your daughter has great taste if she likes this *anime*!"
         },
         {
-          "speaker": "小贝",
-          "content": "原来如此！那我就放心了！"
+          "speaker": "Flossy",
+          "content": "I see! That's a relief!"
         }
       ]
     }

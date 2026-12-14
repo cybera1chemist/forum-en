@@ -1,50 +1,50 @@
 {
   "meta": {
-    "board": "闲聊吐槽",
+    "board": "Chit-chat",
     "isAnonymous": true,
     "pinned": false,
-    "title": "救救孩子的眼睛吧",
+    "title": "Please Save My Eyes",
     "author_id": 6,
-    "keywords": ["写作", "手机", "电子产品", "折纸"],
+    "keywords": ["writing", "smartphone", "electronic devices", "origami"],
     "search-only": true
   },
-  "content": "感觉自己工作的时候要盯着电脑看，闲下来的时候，又去追剧、刷手机、打游戏，还是要盯着屏幕。这样下去，眼睛迟早会报废的！\n难道就没有什么不需要用到电子产品的放松方式了吗！？",
+  "content": "At work, I have to stare at a computer. When I have free time, I watch shows, scroll on my phone, or play games—which still means staring at a screen. If this keeps up, my eyes are going to give out sooner or later!\nIsn't there any way to relax that doesn't involve electronic devices?!",
   "replies": [
     {
       "authorId": 2,
-      "content": "也许可以试着学一些新的小技能？比如学一门新乐器，学画画之类的"
+      "content": "Maybe you could try learning a new skill? Like picking up an instrument or learning to draw."
     },
     {
       "authorId": 5,
-      "content": "还可以试试写作！随便写一些什么日常感想，把坏心情都宣泄在纸上！"
+      "content": "You could try writing too! Jot down some thoughts about your day and pour all your bad feelings onto the page!"
     },
     {
       "authorId": 4,
-      "content": "可是我工作结束之后，一般已经脑力耗尽了，学不动新东西了，也没有精力去写作了……"
+      "content": "But by the time I finish work, my brain is usually completely drained. I can't learn anything new or find the energy to write..."
     },
     {
       "authorId": 3,
-      "content": "要不试试做一些小手工呢？"
+      "content": "Why not try making some crafts?"
     },
     {
       "authorId": 3,
-      "content": "比如折纸之类的，跟着教程一步步来就行，不用动脑子。而且也不需要特地去买手工材料，只要有纸就可以了。"
+      "content": "You could try origami, for example. Just follow a tutorial step by step; you don't have to think too hard. And you don't need to buy any special craft supplies—paper is all you need."
     },
     {
       "authorId": 6,
-      "content": "好像很有道理！"
+      "content": "That sounds like a good idea!"
     },
     {
       "authorId": 6,
-      "content": "请问有没有什么折纸教程推荐的呀？"
+      "content": "Do you have any origami tutorials you'd recommend?"
     },
     {
       "authorId": 3,
-      "content": "https://cn.howorigami.com/post/d19b993d8b.html 这个网站不错，教程挺丰富的。"
+      "content": "https://cn.howorigami.com/post/d19b993d8b.html This site is pretty good and has lots of tutorials."
     },
     {
       "authorId": 6,
-      "content": "非常感谢！"
+      "content": "Thank you so much!"
     }
   ],
   "anonymousIdentities": [14, 33, 5, 23, 8, 41]

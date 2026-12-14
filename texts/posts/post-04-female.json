@@ -1,46 +1,46 @@
 {
   "meta": {
-    "board": "闲聊吐槽",
+    "board": "Chit-chat",
     "isAnonymous": true,
     "pinned": false,
-    "title": "不知道第多少次被认成男生了，无语……",
+    "title": "I've Lost Count of How Many Times I've Been Mistaken for a Guy. Seriously...",
     "author_id": 6,
-    "keywords": ["性别", "女生", "男生", "程序员", "作家", "漫画家", "刻板印象", "职业", "职场"],
+    "keywords": ["gender", "girls", "boys", "programmer", "writer", "comic artist", "stereotype", "occupation", "workplace"],
     "search-only": false
   },
-  "content": "今天在项目群里把一个卡了三天的bug定位了，顺手写了段排查思路发出去。客户那边的负责人回复说：“小伙子可以啊，思路很清晰。” \n我：”谢谢，但是我不是小伙子，我是女生。”\n客户：”啊？真没想到，技术力这么强，竟然是女生呀！”\n什么意思，技术力强就默认是男生？真的很无语，要不是对方是客户，我就直接怼回去了。\n当了几年程序员了，类似的事情也不是第一次发生了……提交了代码之后，被别人夸“这哥们代码写得真规范”；加班工作之后，本来就累，听到别人说“程序小哥辛苦了”，心里一下子更烦了。\n这种职业刻板印象能不能从地球上消失啊啊啊啊！！！",
+  "content": "Today I tracked down a bug that had been blocking our project for three days and shared a few notes on how I found it. The client's lead replied, \"Nice work, young man. Your reasoning is very clear.\"\nMe: \"Thanks, but I'm not a young man. I'm a woman.\"\nClient: \"Oh? I never would have guessed. You're so technically skilled, even though you're a woman!\"\nWhat is that supposed to mean? If you're good with technology, people assume you're a man? It was so frustrating. If they hadn't been a client, I would've given them a piece of my mind.\nI've been a programmer for a few years, and this isn't the first time something like this has happened... After I submitted some code, someone praised me with, \"This guy writes such clean code.\" After working overtime, I was already exhausted, and hearing someone say, \"Good job, young man,\" just made me even more annoyed.\nCan these occupational stereotypes please disappear from the face of the earth!!!",
   "replies": [
     {
       "authorId": 5,
-      "content": "我去，楼主的经历我太有共鸣了！我第一次投稿我的悬疑小说的时候，编辑给我打电话，听了我的声音之后，很惊讶地说没想到作者是女生，因为这本小说里面的推理又硬核、凶手又狠，还没有感情戏。我直接在电话那头翻了个白眼……"
+      "content": "Oh wow, OP, I can relate so much! When I first submitted my mystery novel, the editor called me. After hearing my voice, they said in surprise that they hadn't expected the author to be a woman, because the novel had such hard-core deductions, such a vicious killer, and no romance. I rolled my eyes right there on the phone..."
     },
     {
       "authorId": 6,
-      "content": "哈哈哈哈，笑死我了，什么叫“还没有感情戏”啊，他是不是觉得女作家写的小说一定都是感情细腻、全是言情戏码的那种啊。"
+      "content": "Hahahaha, that's hilarious. What do they mean, \"no romance\"? Do they think novels by women always have delicate emotions and are full of love stories?"
     },
     {
       "authorId": 2,
-      "content": "阿加莎·克里斯蒂不就是非常著名的女悬疑小说作家吗？我超喜欢她的书的。"
+      "content": "Isn't Agatha Christie a very famous woman mystery writer? I love her books."
     },
     {
       "authorId": 5,
-      "content": "就是说嘛！"
+      "content": "Exactly!"
     },
     {
       "authorId": 6,
-      "content": "是那个编辑自己的问题，别管他。"
+      "content": "That's the editor's problem. Don't let it get to you."
     },
     {
       "authorId": 3,
-      "content": "其实，相比于上个世纪，现在已经好很多了。我画了一辈子画，现在能被大家尊称一声“漫画家”；但是，在我年轻那会儿，差不多八十年代的时候，漫画行业基本是男人的天下。女的想进去，人家嘴上不说，心里默认你干不长——迟早要*结婚*生孩子嘛，报社招美编，同等条件肯定优先要男的。我一开始只能在家接点零碎活儿，给儿童杂志画插图，署个中性笔名，人家才愿意给版面。后来画了好几年，慢慢有人认了，才敢把真名亮出来。那时候编辑部开会，一屋子男的抽烟，我进去他们才掐，说“哟，还有女同志”。我说我都画了十年了，你们今天才知道我是女的？"
+      "content": "Things are much better now than they were last century. I've spent my whole life drawing, and now people respectfully call me a \"comic artist.\" But when I was young, around the 1980s, the comic industry was practically all men. People wouldn't say it outright, but they assumed a woman wouldn't last—she'd get *married* and have children sooner or later. When newspapers hired illustrators, they'd choose a man over a woman with the same qualifications. At first, I could only take odd jobs from home, drawing illustrations for children's magazines under a gender-neutral pen name. That was the only way they'd give me space in the magazine. After years of drawing, people gradually recognized my work, and I finally dared to use my real name. Back then, the editorial office would be full of men smoking during meetings. They only put out their cigarettes when I walked in, saying, \"Oh, there's a woman here.\" I'd tell them, \"I've been drawing for ten years. You only just realized I'm a woman?\""
     },
     {
       "authorId": 5,
-      "content": "奶奶您这经历听着就憋屈……"
+      "content": "Grandma, that sounds so frustrating..."
     },
     {
       "authorId": 3,
-      "content": "哈哈，都已经是过去的事情啦。"
+      "content": "Haha, that's all in the past now."
     }
   ],
   "anonymousIdentities": [36, 23, 11, 10, 35, 25]

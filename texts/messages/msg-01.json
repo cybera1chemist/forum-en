@@ -1,242 +1,242 @@
 {
-    "speaker1": "小贝",
-    "speaker2": "核突",
+    "speaker1": "Flossy",
+    "speaker2": "Wat Dat",
 
     "dialogs": [
         {
-            "time": "两年前",
+            "time": "Two years ago",
             "content": [
                 {
-                    "speaker": "核突",
-                    "content": "道友，冒昧叨扰。"
+                    "speaker": "Wat Dat",
+                    "content": "Greetings, fellow Daoist. I hope you don't mind the interruption."
                 },
                 {
-                    "speaker": "核突",
-                    "content": "贫道近日整理了一批随身法器，有开过光的转运手链、镇宅平安符、五行调和串珠等物，皆是难得的好货。讲究的便是一个缘字，物件与人合，则诸事顺遂；物件与人不合，再贵也是枉然。"
+                    "speaker": "Wat Dat",
+                    "content": "This humble Taoist has recently gathered a collection of personal ritual objects: consecrated good-luck bracelets, protective home talismans, beads for balancing the Five Elements, and other rare treasures. What matters is affinity: when an object and its owner are suited to each other, all goes smoothly; when they aren't, even the most expensive object is useless."
                 },
                 {
-                    "speaker": "核突",
-                    "content": "眼下贫道手头周转，故以低价转予有缘之人，价格远低于市面。若道友近日恰逢运势不济、诸事缠身，不妨来瞧一瞧。买卖不成也无妨，结个善缘总是好的。"
+                    "speaker": "Wat Dat",
+                    "content": "This humble Taoist needs some cash at the moment, so I'm offering them at a low price to those who are meant to have them—far below the going rate. If your luck has been poor lately and troubles keep piling up, fellow Daoist, why not take a look? No worries if you don't buy anything; making a good connection is worthwhile too."
                 },
                 {
-                    "speaker": "核突",
-                    "content": "有意请回信，先到先得，莫待缘尽空叹。"
+                    "speaker": "Wat Dat",
+                    "content": "If you're interested, please reply. First come, first served—don't wait until the opportunity has passed."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "不用了，谢谢！"
+                    "speaker": "Flossy",
+                    "content": "No thanks!"
                 }
             ]
         },
         {
-            "time": "一年前",
+            "time": "One year ago",
             "content": [
                 {
-                    "speaker": "核突",
-                    "content": "这位道友，近来可好？"
+                    "speaker": "Wat Dat",
+                    "content": "How have you been, fellow Daoist?"
                 },
                 {
-                    "speaker": "核突",
-                    "content": "贫道手中尚有一批珍藏药材，皆为平日四处寻访所得，内有几味少见的山野异草，寻常药铺未必能见。药有药性，草有草灵，识货之人自然明白其中门道。"
+                    "speaker": "Wat Dat",
+                    "content": "This humble Taoist still has a collection of rare medicinal herbs, gathered during my travels. Some are unusual wild plants that ordinary pharmacies may never carry. Every medicine has its properties, and every plant its spirit; those who know quality will understand."
                 },
                 {
-                    "speaker": "核突",
-                    "content": "近日因有别事要办，现忍痛低价出手。无论是供奉收藏、研究古方，还是单纯对这些奇门草木感兴趣，都可以来问问。具体品类与价格，私下详谈，合眼缘的还可再商量。"
+                    "speaker": "Wat Dat",
+                    "content": "I have other business to attend to, so I'm reluctantly selling them at a low price. Whether you'd like to collect them, study ancient remedies, or are simply interested in unusual plants, feel free to ask. We can discuss the types and prices privately, and if we get along, there's room to negotiate."
                 },
                 {
-                    "speaker": "核突",
-                    "content": "世间万物皆讲缘法，今日遇见便是缘分。道友若有兴趣，尽早回复，贫道可不敢保证这些东西会在手里留多久。"
+                    "speaker": "Wat Dat",
+                    "content": "Everything in this world depends on affinity; meeting today is fate. If you're interested, fellow Daoist, reply soon. I can't promise these things will stay in my hands for long."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "少见的山野异草？吃起来是什么味道？"
+                    "speaker": "Flossy",
+                    "content": "Rare wild plants? What do they taste like?"
                 },
                 {
-                    "speaker": "核突",
-                    "content": "既然是少见的不同寻常的药材，吃起来自然是不同寻常的味道。"
+                    "speaker": "Wat Dat",
+                    "content": "They're unusual medicinal herbs, so naturally they have unusual flavors."
                 },
                 {
-                    "speaker": "核突",
-                    "content": "这般天材地宝，吸取了天地精华，食用起来必然能让人感受到其中蕴含的灵性。"
+                    "speaker": "Wat Dat",
+                    "content": "These heavenly treasures have absorbed the essence of nature. Surely, consuming them will let you experience the spirituality within."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "这么神奇？"
+                    "speaker": "Flossy",
+                    "content": "They're that amazing?"
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "我要搞一点来研究研究，看看能不能创造什么新菜式。"
+                    "speaker": "Flossy",
+                    "content": "I'll get some to experiment with and see if I can come up with a new dish."
                 },
                 {
-                    "speaker": "核突",
-                    "content": "这位道友，这些药材不仅仅是用来吃的……人们一般会使用这些药材来调配药汤、焚香、制作香囊、沐浴等，以调节自身的灵性与气场，起到净化身心灵的作用。"
+                    "speaker": "Wat Dat",
+                    "content": "Fellow Daoist, these herbs aren't just for eating... People usually use them to brew medicinal decoctions, burn as incense, make sachets, or bathe with, to adjust their spirituality and aura and purify the mind, body, and spirit."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "你卖的这些靠不靠谱呀？"
+                    "speaker": "Flossy",
+                    "content": "Can I trust what you're selling?"
                 },
                 {
-                    "speaker": "核突",
-                    "content": "绝对靠谱，之前我们论坛一个漫画家买了很多回去，用完以后赞不绝口，为了感谢我，还请我去她家乡旅游呢。"
+                    "speaker": "Wat Dat",
+                    "content": "Absolutely. A comic artist on our forum bought a lot of them before. She couldn't stop praising them after using them, and even thanked me by inviting me to visit her hometown."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "真的假的？"
+                    "speaker": "Flossy",
+                    "content": "Really?"
                 },
                 {
-                    "speaker": "核突",
-                    "content": "千真万确，我之前还在论坛发过帖子感谢她呢，你去搜索*药材*就能看到了。"
+                    "speaker": "Wat Dat",
+                    "content": "It's absolutely true. I even posted a thank-you message on the forum. Search for *herbs* and you'll find it."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "还真是。"
+                    "speaker": "Flossy",
+                    "content": "There it is."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "看起来还蛮靠谱的，那我先买一点试试看好了。"
+                    "speaker": "Flossy",
+                    "content": "It does seem trustworthy. I'll buy a little and try it out."
                 },
                 {
-                    "speaker": "核突",
-                    "content": "[图片已过期，无法查看]"
+                    "speaker": "Wat Dat",
+                    "content": "[Image expired and can no longer be viewed]"
                 },
                 {
-                    "speaker": "核突",
-                    "content": "扫这个二维码就能进店铺小程序下单了。"
+                    "speaker": "Wat Dat",
+                    "content": "Scan this QR code to open the store's mini app and place an order."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "买好了。"
+                    "speaker": "Flossy",
+                    "content": "I placed the order."
                 },
                 {
-                    "speaker": "核突",
-                    "content": "感恩道友！愿道友福泽绵长，诸事顺遂。"
+                    "speaker": "Wat Dat",
+                    "content": "Thank you, fellow Daoist! May your good fortune endure and may all go smoothly."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "要是买回来发现不好吃，我就投诉你。"
+                    "speaker": "Flossy",
+                    "content": "If I buy them and they taste bad, I'm filing a complaint."
                 },
                 {
-                    "speaker": "核突",
-                    "content": "……"
+                    "speaker": "Wat Dat",
+                    "content": "..."
                 }
             ]
         },
         {
-            "time": "十个月前",
+            "time": "Ten months ago",
             "content": [
                 {
-                    "speaker": "小贝",
-                    "content": "兄弟，我有些事情要请教你。"
+                    "speaker": "Flossy",
+                    "content": "Hey, man, I have a question for you."
                 },
                 {
-                    "speaker": "核突",
-                    "content": "什么事呀？能帮到朋友，我肯定知无不言。"
+                    "speaker": "Wat Dat",
+                    "content": "What's up? I'll tell you everything I know if it'll help a friend."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "我最近在尝试根据初代炼金术师笔记中的配方调配药剂"
+                    "speaker": "Flossy",
+                    "content": "I've been trying to brew a potion using a recipe from the First Alchemist's notes."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "我这是第一次配药，之前也没什么经验"
+                    "speaker": "Flossy",
+                    "content": "It's my first time making a potion. I don't have much experience."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "我是完全按照笔记上的配方和操作执行的，不知道为什么，试了好几次，最后都失败了"
+                    "speaker": "Flossy",
+                    "content": "I followed the recipe and instructions in the notes exactly, but I don't know why—all my attempts have failed."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "兄弟，我看你好像懂得挺多，你有没有这方面的经验呀？"
+                    "speaker": "Flossy",
+                    "content": "You seem to know a lot, man. Have you done this before?"
                 },
                 {
-                    "speaker": "核突",
-                    "content": "哎，我估计你是踩到那个大坑了"
+                    "speaker": "Wat Dat",
+                    "content": "Ah, I think you fell into the usual trap."
                 },
                 {
-                    "speaker": "核突",
-                    "content": "初代炼金术师在笔记中使用的数字都是*十二进制*的，而不是我们常用的十进制"
+                    "speaker": "Wat Dat",
+                    "content": "The numbers used by the First Alchemist in the notes are in *base twelve*, not the decimal system we usually use."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "什么！？？"
+                    "speaker": "Flossy",
+                    "content": "What!??"
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "那我之前的实验中使用的材料分量岂不是全错了！"
+                    "speaker": "Flossy",
+                    "content": "Then all the quantities of ingredients I used in my experiments were wrong!"
                 },
                 {
-                    "speaker": "核突",
-                    "content": "哈哈，这个坑我之前也踩过，冥思苦想了好久，才发现了这个规律"
+                    "speaker": "Wat Dat",
+                    "content": "Haha, I fell into that trap too. It took me ages of thinking before I figured it out."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "多谢核突兄弟赐教！"
+                    "speaker": "Flossy",
+                    "content": "Thanks for the help, Wat Dat!"
                 }
             ]
         },
         {
-            "time": "三周前",
+            "time": "Three weeks ago",
             "content": [
                 {
-                    "speaker": "小贝",
-                    "content": "核突兄弟，你有没有发现我们论坛最近说话的人越来越少了？就连很多管理员都渐渐不怎么发言了。"
+                    "speaker": "Flossy",
+                    "content": "Wat Dat, have you noticed that fewer and fewer people are posting on the forum lately? Even a lot of the administrators have gone quiet."
                 },
                 {
-                    "speaker": "核突",
-                    "content": "好像是哦，连兔哥话都变少了。"
+                    "speaker": "Wat Dat",
+                    "content": "It does seem that way. Even Bunny Bro has been talking less."
                 },
                 {
-                    "speaker": "核突",
-                    "content": "大概是因为最近大家工作都很忙？"
+                    "speaker": "Wat Dat",
+                    "content": "Maybe everyone's been busy with work lately?"
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "真的只是因为大家都很忙吗？"
+                    "speaker": "Flossy",
+                    "content": "Is it really just because everyone's busy?"
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "兄弟，你在我们论坛人脉这么广，总该知道些什么吧？"
+                    "speaker": "Flossy",
+                    "content": "You know so many people on this forum, man. You must have heard something, right?"
                 },
                 {
-                    "speaker": "核突",
-                    "content": "唉，这么跟你说吧……"
+                    "speaker": "Wat Dat",
+                    "content": "Sigh. Let me put it this way..."
                 },
                 {
                     "type": "notice",
-                    "content": "[此段内容已被防泄漏程序自动加密]"
+                    "content": "[This section was automatically encrypted by the anti-leak program]"
                 },
                 {
-                    "speaker": "核突",
-                    "content": "这些都是道听途说的二手消息，我也不知道具体内情，你不要跟别人说啊。"
+                    "speaker": "Wat Dat",
+                    "content": "This is all secondhand gossip, and I don't know the full story. Don't tell anyone else, okay?"
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "放心。"
+                    "speaker": "Flossy",
+                    "content": "Don't worry."
                 }
             ]
         },
         {
-            "time": "一周前",
+            "time": "One week ago",
             "content": [
                 {
-                    "speaker": "小贝",
-                    "content": "核突兄弟，你看了兔哥新发的那个公告了吗？"
+                    "speaker": "Flossy",
+                    "content": "Wat Dat, did you see the new announcement Bunny Bro posted?"
                 },
                 {
-                    "speaker": "核突",
-                    "content": "你说那个匿名周活动？"
+                    "speaker": "Wat Dat",
+                    "content": "You mean the Anonymous Week event?"
                 },
                 {
                     "type": "notice",
-                    "content": "[此段内容已被防泄漏程序自动加密]"
+                    "content": "[This section was automatically encrypted by the anti-leak program]"
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "我觉得你猜的很有道理。"
+                    "speaker": "Flossy",
+                    "content": "I think your guess makes a lot of sense."
                 },
                 {
-                    "speaker": "小贝",
-                    "content": "那我们得多发点帖子，说不定能帮上兔哥的忙。"
+                    "speaker": "Flossy",
+                    "content": "Then we should post more. Maybe we can help Bunny Bro."
                 }
             ]
         }

@@ -1,34 +1,34 @@
 {
   "meta": {
-    "board": "求助答疑",
+    "board": "Q&A",
     "isAnonymous": true,
     "pinned": false,
-    "title": "有人知道怎么求三角形的四心吗？",
+    "title": "Does Anyone Know How to Find the Four Centers of a Triangle?",
     "author_id": 1,
-    "keywords": ["三角形", "重心", "内心", "外心", "垂心", "作业"],
+    "keywords": ["triangle", "centroid", "incenter", "circumcenter", "orthocenter", "homework"],
     "search-only": true
   },
-  "content": "如题。",
+  "content": "As the title says.",
   "replies": [
     {
       "authorId": 5,
-      "content": "什么四心？听起来好神秘"
+      "content": "The four centers? That sounds mysterious."
     },
     {
       "authorId": 1,
-      "content": "我也不知道，我去问下我女儿"
+      "content": "I don't know either. I'll ask my daughter."
     },
     {
       "authorId": 2,
-      "content": "我记得好像是重心，垂心，内心和外心吧？"
+      "content": "I think they're the centroid, orthocenter, incenter, and circumcenter, right?"
     },
     {
       "authorId": 1,
-      "content": "重心：三角形的中线交点\n垂心：三角形的高线交点\n内心：三角形的内接圆的圆心\n外心：三角形的外接圆的圆心"
+      "content": "Centroid: the point where a triangle's medians intersect\nOrthocenter: the point where a triangle's altitudes intersect\nIncenter: the center of the triangle's inscribed circle\nCircumcenter: the center of the triangle's circumscribed circle"
     },
     {
       "authorId": 2,
-      "content": "现在网上好像有很多数学计算器吧"
+      "content": "There seem to be lots of math calculators online now."
     },
     {
       "authorId": 2,
@@ -36,11 +36,11 @@
     },
     {
       "authorId": 2,
-      "content": "比如这个链接，把三角形三个顶点的坐标输入进去，程序就自动帮你计算出外心的坐标了，很方便的"
+      "content": "For example, with this link, you enter the coordinates of the triangle's three vertices, and the program automatically calculates the circumcenter's coordinates. It's really convenient."
     },
     {
       "authorId": 1,
-      "content": "好的！感谢感谢！"
+      "content": "Great! Thanks so much!"
     }
   ],
   "anonymousIdentities": [30, 16, 43, 9, 22, 38]

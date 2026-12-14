@@ -49,17 +49,17 @@
 
     const available = isUserProfileAvailable(userId);
     if (available === null) {
-      showToast("无法确认用户解锁状态，请刷新页面后重试。");
+      showToast("Couldn't verify whether this user's profile is unlocked. Refresh the page and try again.");
       return;
     }
     if (!available) {
-      showToast("暂时无法查看此用户的个人主页。");
+      showToast("This user's profile is not available yet.");
       return;
     }
 
     const routeId = avatar.dataset.profileRouteId;
     if (!/^[\da-f]{12}$/i.test(routeId ?? "")) {
-      showToast("无法打开此用户的个人主页，请刷新页面后重试。");
+      showToast("Couldn't open this user's profile. Refresh the page and try again.");
       return;
     }
 

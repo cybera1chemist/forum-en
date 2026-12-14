@@ -10,7 +10,7 @@ function validateMessage(message, filename, usersByNickname) {
     || !usersByNickname.has(message.speaker2)
     || !Array.isArray(message.dialogs)
   ) {
-    throw new Error(`私信 ${filename} 的参与者或对话格式错误。`);
+    throw new Error(`Message ${filename} has invalid participants or dialogue structure.`);
   }
 
   message.dialogs.forEach((dialog, index) => {
@@ -24,15 +24,15 @@ function validateMessage(message, filename, usersByNickname) {
         if (entry.type === "notice") return "speaker" in entry;
         if (entry.type === "link") {
           return ![message.speaker1, message.speaker2].includes(entry.speaker)
-            || entry.content !== "[分享链接：帕拉恩度]"
-            || entry.link_text !== "[分享链接：帕拉恩度]"
+            || entry.content !== "[Shared link: Palandu]"
+            || entry.link_text !== "[Shared link: Palandu]"
             || entry.href !== MESSAGE_SHARED_LINK_URL;
         }
         return entry.type !== undefined
           || ![message.speaker1, message.speaker2].includes(entry.speaker);
       })
     ) {
-      throw new Error(`私信 ${filename} 的第 ${index + 1} 段对话格式错误。`);
+      throw new Error(`Dialogue ${index + 1} in message ${filename} has an invalid format.`);
     }
   });
 
@@ -44,7 +44,7 @@ function validateMessage(message, filename, usersByNickname) {
 }
 
 function renderMessageAvatar(user) {
-  const profileAttributes = `data-profile-user-id="${Number(user.id)}" data-profile-route-id="${escapeHTML(user.route_id)}" title="查看${escapeHTML(user.nickname)}的个人主页"`;
+  const profileAttributes = `data-profile-user-id="${Number(user.id)}" data-profile-route-id="${escapeHTML(user.route_id)}" title="View ${escapeHTML(user.nickname)}'s profile"`;
   const avatarUrl = user.avatar_path
     ? escapeHTML(new URL(user.avatar_path, projectRoot).href)
     : "";
@@ -109,7 +109,7 @@ function renderConversationList(conversations, viewerId, selectedId, unlockedUse
     const preview = lastDialog.content[lastDialog.content.length - 1].content;
     const otherSpeakerUnlocked = Number(otherSpeaker.id) === 0
       || unlockedUsers.has(Number(otherSpeaker.id));
-    const displayName = otherSpeakerUnlocked ? otherSpeaker.nickname : "未知用户";
+    const displayName = otherSpeakerUnlocked ? otherSpeaker.nickname : "Unknown user";
     const avatar = otherSpeakerUnlocked
       ? renderMessageAvatar(otherSpeaker)
       : renderLockedMessageAvatar();
@@ -148,7 +148,7 @@ function selectConversation(conversations, viewerId, messageId, unlockedUsers) {
   const panel = document.querySelector("#message-conversation-panel");
   panel.innerHTML = isConversationUnlocked(conversation, unlockedUsers)
     ? renderConversation(conversation, viewerId)
-    : '<div class="message-locked-placeholder">该对话暂不可查看。</div>';
+    : '<div class="message-locked-placeholder">This conversation is locked.</div>';
   panel.setAttribute("aria-labelledby", `conversation-tab-${messageId}`);
   panel.scrollTop = panel.scrollHeight;
 
@@ -163,37 +163,37 @@ async function initializeMessagesPage() {
   const target = document.querySelector("#messages-content");
   const userRouteId = new URLSearchParams(window.location.search).get("u");
   if (!/^[\da-f]{12}$/i.test(userRouteId ?? "")) {
-    target.innerHTML = '<div class="error-row">未指定有效用户。<a href="../index.html">返回论坛主页</a></div>';
+    target.innerHTML = '<div class="error-row">No valid user specified. <a href="../index.html">Return to the forum home page</a></div>';
     return;
   }
 
   try {
     const [userConfig, messageIndex] = await Promise.all([
-      fetchJson(new URL("configs/users.json", projectRoot), "用户资料"),
-      fetchJson(new URL("texts/messages/index.json", projectRoot), "私信清单")
+      fetchJson(new URL("configs/users.json", projectRoot), "User profiles"),
+      fetchJson(new URL("texts/messages/index.json", projectRoot), "Message index")
     ]);
     if (!userConfig || typeof userConfig !== "object" || Array.isArray(userConfig)) {
-      throw new Error("用户资料格式错误：内容必须是对象。");
+      throw new Error("Invalid user profile data: expected an object.");
     }
     if (!messageIndex || typeof messageIndex !== "object" || Array.isArray(messageIndex)) {
-      throw new Error("私信清单格式错误：内容必须是对象。");
+      throw new Error("Invalid message index: expected an object.");
     }
 
     const usersByNickname = new Map(
       Object.values(userConfig).map((user) => [user.nickname, user])
     );
     const user = Object.values(userConfig).find((candidate) => candidate.route_id === userRouteId);
-    if (!user) throw new Error("找不到该用户。");
+    if (!user) throw new Error("User not found.");
     const viewerId = Number(user.id);
     if (!Number.isInteger(viewerId) || viewerId < 0) {
-      throw new Error("用户资料格式错误：用户 ID 无效。");
+      throw new Error("Invalid user profile: user ID is invalid.");
     }
 
     if (viewerId === 0) {
       target.innerHTML = `
         <section class="messages-empty">
-          <h1>管理员私信</h1>
-          <p>收件箱目前没有私信。</p>
+          <h1>Administrator's Messages</h1>
+          <p>Your inbox is empty.</p>
         </section>
       `;
       return;
@@ -205,13 +205,13 @@ async function initializeMessagesPage() {
       || typeof filename !== "string"
       || !/^msg-[\da-z-]+\.json$/i.test(filename)
     ))) {
-      throw new Error("私信清单格式错误：ID 或文件名格式无效。");
+      throw new Error("Invalid message index: ID or filename format is invalid.");
     }
 
     const conversations = await Promise.all(entries.map(async ([id, filename]) => {
       const rawMessage = await fetchJson(
         new URL(`texts/messages/${encodeURIComponent(filename)}`, projectRoot),
-        `私信 ${filename}`
+        `Message ${filename}`
       );
       const message = validateMessage(rawMessage, filename, usersByNickname);
       return {
@@ -229,9 +229,9 @@ async function initializeMessagesPage() {
     if (userConversations.length === 0) {
       target.innerHTML = `
         <section class="messages-empty">
-          <h1>${escapeHTML(user.nickname)} 的私信</h1>
-          <p>暂时没有可显示的对话。</p>
-          <a class="message-back-link" href="user.html?u=${encodeURIComponent(user.route_id)}">返回用户主页</a>
+          <h1>${escapeHTML(user.nickname)}'s Messages</h1>
+          <p>There are no conversations to display yet.</p>
+          <a class="message-back-link" href="user.html?u=${encodeURIComponent(user.route_id)}">Back to profile</a>
         </section>
       `;
       return;
@@ -250,14 +250,14 @@ async function initializeMessagesPage() {
     target.innerHTML = `
       <header class="messages-page-heading">
         <div>
-          <h1>${escapeHTML(user.nickname)} 的私信</h1>
+          <h1>${escapeHTML(user.nickname)}'s Messages</h1>
         </div>
-        <a class="message-back-link" href="user.html?u=${encodeURIComponent(user.route_id)}" target="_self">返回用户主页</a>
+        <a class="message-back-link" href="user.html?u=${encodeURIComponent(user.route_id)}" target="_self">Back to profile</a>
       </header>
       <div class="messages-inbox-layout">
         <aside class="conversation-sidebar">
-          <h2>对话 </h2>
-          <div class="conversation-tabs" role="tablist" aria-label="选择私信对话">
+          <h2>Conversations</h2>
+          <div class="conversation-tabs" role="tablist" aria-label="Choose a conversation">
             ${renderConversationList(userConversations, viewerId, selectedMessageId, unlockedUsers)}
           </div>
         </aside>
@@ -275,9 +275,9 @@ async function initializeMessagesPage() {
       });
     });
     selectConversation(userConversations, viewerId, selectedMessageId, unlockedUsers);
-    document.title = `${user.nickname} 的私信 — 炼金术师论坛`;
+    document.title = `${user.nickname}'s Messages — The Alchemist Forum`;
   } catch (error) {
-    target.innerHTML = `<div class="error-row">${escapeHTML(error.message)}<br><a href="user.html?u=${encodeURIComponent(userRouteId)}">返回用户主页</a></div>`;
+    target.innerHTML = `<div class="error-row">${escapeHTML(error.message)}<br><a href="user.html?u=${encodeURIComponent(userRouteId)}">Back to profile</a></div>`;
   }
 }
 
