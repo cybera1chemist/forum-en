@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "board": "求助答疑",
+    "isAnonymous": true,
+    "pinned": false,
+    "title": "有人知道怎么求三角形的四心吗？",
+    "author_id": 1,
+    "keywords": ["三角形", "重心", "内心", "外心", "垂心", "作业"],
+    "search-only": true
+  },
+  "content": "如题。",
+  "replies": [
+    {
+      "authorId": 5,
+      "content": "什么四心？听起来好神秘"
+    },
+    {
+      "authorId": 1,
+      "content": "我也不知道，我去问下我女儿"
+    },
+    {
+      "authorId": 2,
+      "content": "我记得好像是重心，垂心，内心和外心吧？"
+    },
+    {
+      "authorId": 1,
+      "content": "重心：三角形的中线交点\n垂心：三角形的高线交点\n内心：三角形的内接圆的圆心\n外心：三角形的外接圆的圆心"
+    },
+    {
+      "authorId": 2,
+      "content": "现在网上好像有很多数学计算器吧"
+    },
+    {
+      "authorId": 2,
+      "content": "https://calculatorlib.com/zh/circumcenter-calculator"
+    },
+    {
+      "authorId": 2,
+      "content": "比如这个链接，把三角形三个顶点的坐标输入进去，程序就自动帮你计算出外心的坐标了，很方便的"
+    },
+    {
+      "authorId": 1,
+      "content": "好的！感谢感谢！"
+    }
+  ],
+  "anonymousIdentities": [30, 16, 43, 9, 22, 38]
+}

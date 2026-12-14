@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090711">
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+    <title>管理员功能 — 炼金术师论坛</title>
+    <link rel="stylesheet" href="../assets/css/forum.css">
+    <script src="../assets/js/navigation.js" defer></script>
+    <script src="../assets/js/open-links-in-new-tab.js" defer></script>
+    <script src="../assets/js/avatar-profile-links.js" defer></script>
+    <script src="../assets/js/forum.js" defer></script>
+  </head>
+  <body data-page="admin">
+    <div class="ambient ambient--home" aria-hidden="true"></div>
+    <div id="site-navigation"></div>
+    <div class="site-shell">
+      <main class="tool-page">
+        <h1>管理员功能</h1>
+        <section class="admin-feature-list" aria-label="管理员功能列表">
+          <button class="admin-feature" type="button" data-admin-unavailable>
+            <span class="admin-feature-icon" aria-hidden="true">＋</span>
+            <span><strong>发布新公告</strong></span>
+            <span class="admin-feature-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button class="admin-feature" type="button" data-admin-unavailable>
+            <span class="admin-feature-icon" aria-hidden="true">≡</span>
+            <span><strong>查看操作日志</strong></span>
+            <span class="admin-feature-arrow" aria-hidden="true">↗</span>
+          </button>
+          <a class="admin-feature admin-feature--available" href="user_search.html">
+            <span class="admin-feature-icon" aria-hidden="true">⌕</span>
+            <span><strong>解锁用户信息</strong></span>
+            <span class="admin-feature-arrow" aria-hidden="true">↗</span>
+          </a>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <a class="footer-brand" href="../index.html">炼金术师论坛 <span>© 2026</span></a>
+      </footer>
+    </div>
+    <div class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
