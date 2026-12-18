@@ -1,4 +1,4 @@
-const MESSAGE_SHARED_LINK_URL = "https://cybera1chemist.github.io/palandu/";
+const MESSAGE_SHARED_LINK_URL = "https://cybera1chemist.github.io/palandu-en/";
 
 function validateMessage(message, filename, usersByNickname) {
   if (
